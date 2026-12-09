@@ -1,0 +1,160 @@
+{
+  "aeropuerto": {
+    "nombre": "Aeropuerto Internacional General Francisco Javier Mina (Tampico)",
+    "iata": "TAM",
+    "oaci": "MMTM",
+    "lat": 22.2964,
+    "lon": -97.8659
+  },
+  "ultima_ejecucion_utc": "2026-12-04T05:30:50.516662+00:00",
+  "fuentes": {
+    "clima_metar": {
+      "fuente": "AviationWeather.gov (NOAA)",
+      "estacion": "MMTM",
+      "metar_registros": 18,
+      "estaciones_metar": [
+        "MMTM"
+      ],
+      "taf_registros": 1,
+      "archivos": [
+        "datos/raw/clima_metar/metar_mmtm_24h.json",
+        "datos/raw/clima_metar/metar_mmtm_24h.csv",
+        "datos/raw/clima_metar/taf_mmtm.json"
+      ],
+      "estado": "ok"
+    },
+    "radar_adsb": {
+      "fuente": "https://opendata.adsb.fi/api/v3/lat/22.2964/lon/-97.8659/dist/150",
+      "estado": "ok",
+      "aeronaves_detectadas": 12,
+      "archivos": [
+        "datos/raw/radar_adsb/radar_tampico.json",
+        "datos/raw/radar_adsb/vuelos_adsb_tampico.csv"
+      ]
+    },
+    "geoespacial": {
+      "fuente": "OurAirports (GitHub)",
+      "estado": "ok",
+      "registros_totales_origen": 86475,
+      "registros_filtrados": 2707,
+      "contiene_MMTM_TAM": true,
+      "archivos": [
+        "datos/raw/geoespacial/aeropuertos_mx_y_conexiones.csv"
+      ]
+    },
+    "nlp_noticias": {
+      "fuente": "Google News RSS (MX es-419)",
+      "estado": "ok",
+      "noticias_unicas": 193,
+      "archivos": [
+        "datos/raw/nlp_noticias/noticias_aeropuerto_tampico.csv"
+      ]
+    },
+    "afac": {
+      "fuente": "AFAC (gob.mx)",
+      "estado": "ok",
+      "descargados": [
+        {
+          "archivo": "datos/raw/afac/Estadistica_mensual_por_origen_-_destino_2006__sase06.xls",
+          "bytes": 2134528,
+          "hojas": [
+            "REGNAL",
+            "REGINT",
+            "FLETNAL",
+            "FLETINT"
+          ],
+          "menciona_tampico": true
+        },
+        {
+          "archivo": "datos/raw/afac/Estadistica_mensual_por_origen_-_destino_2020__sase-diciembre-2020-24042025.xlsx",
+          "bytes": 562468,
+          "hojas": [
+            "Top Ten O-D Reg",
+            "REG NAC",
+            "REG INT",
+            "FLET NAC",
+            "FLET INT",
+            "Historial de revisiones"
+          ],
+          "menciona_tampico": true
+        },
+        {
+          "archivo": "datos/raw/afac/Estadistica_operacional_por_origen-destino_Tr__sase-octubre-2026-27112026.xlsx",
+          "bytes": 692412,
+          "hojas": [
+            "Top Ten O-D Reg",
+            "REG NAC",
+            "REG INT",
+            "FLET NAC",
+            "FLET INT"
+          ],
+          "menciona_tampico": true
+        },
+        {
+          "archivo": "datos/raw/afac/Excel_File_Estadistica_Operativa_de_Aeropuert__producto-aeropuertos-2006-2026-oct-27112026.xlsx",
+          "bytes": 706505,
+          "hojas": [
+            "graficos_graphics",
+            "TD Prod Aptos"
+          ],
+          "menciona_tampico": true
+        },
+        {
+          "archivo": "datos/raw/afac/Resumen_operacional_por_aerolinea_Airline_Sta__resumen-octubre-2026-27112026.xlsx",
+          "bytes": 273118,
+          "hojas": [
+            "Resumen",
+            "VLOSREG",
+            "PAXREG",
+            "CARGREG",
+            "OPREG",
+            "VLOSFLET",
+            "PAXFLET",
+            "CARGFLET",
+            "OPFLET"
+          ],
+          "menciona_tampico": true
+        }
+      ]
+    },
+    "datatur": {
+      "fuente": "DataTur SECTUR",
+      "estado": "parcial",
+      "nota": "El portal utiliza tableros interactivos (Power BI / JS) sin enlaces directos .xlsx/.csv en HTML estático.",
+      "powerbi_embeds": [
+        "https://app.powerbi.com/view?r=eyJrIjoiYjE4NGM0NzItNzJjMS00ZjM3LTg4NDUtYzU0YzM2MWYwMDY3IiwidCI6ImNkMTc0Y2RlLWFmM2UtNDE5MS04ZTYzLTkwY2IxYWQyNzk3ZiJ9"
+      ],
+      "descargados": []
+    },
+    "oma_pdf": {
+      "fuente": "OMA Inversionistas (Reportes de Tráfico PDF)",
+      "estado": "ok",
+      "descargados": [
+        {
+          "archivo": "datos/raw/oma_pdf/OMA_Reporte_Trafico_Ago26.pdf",
+          "bytes": 167140,
+          "validacion": "Magic bytes %PDF válidos",
+          "paginas": 3,
+          "menciona_tampico": true,
+          "caracteres_extraidos": 5082
+        },
+        {
+          "archivo": "datos/raw/oma_pdf/OMA_Reporte_Trafico_Oct26.pdf",
+          "bytes": 169763,
+          "validacion": "Magic bytes %PDF válidos",
+          "paginas": 3,
+          "menciona_tampico": true,
+          "caracteres_extraidos": 5120
+        },
+        {
+          "archivo": "datos/raw/oma_pdf/OMA_Reporte_Trafico_Sep26.pdf",
+          "bytes": 169110,
+          "validacion": "Magic bytes %PDF válidos",
+          "paginas": 3,
+          "menciona_tampico": true,
+          "caracteres_extraidos": 5112
+        }
+      ]
+    }
+  }
+}

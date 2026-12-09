@@ -1,0 +1,160 @@
+[
+  {
+    "icaoId": "MMTM",
+    "dbPopTime": "2026-12-04T05:09:18.594Z",
+    "bulletinTime": "2026-12-04T05:09:00.000Z",
+    "issueTime": "2026-12-04T05:09:00.000Z",
+    "validTimeFrom": 1796364000,
+    "validTimeTo": 1796450400,
+    "rawTAF": "TAF MMTM 040509Z 0406/0506 16005KT 4SM HZ BKN020 TEMPO 0411/0414 1SM BR BKN006 OVC020 FM041500 15004KT 5SM HZ SCT030 FM042000 15010KT P6SM SKC FM050300 15005KT 3SM BR BKN010",
+    "mostRecent": 1,
+    "remarks": "",
+    "lat": 22.29,
+    "lon": -97.863,
+    "elev": 21,
+    "prior": 1,
+    "name": "Tampico/Mina Intl",
+    "fcsts": [
+      {
+        "timeFrom": 1796364000,
+        "timeTo": 1796396400,
+        "timeBec": null,
+        "fcstChange": null,
+        "probability": null,
+        "wdir": 160,
+        "wspd": 5,
+        "wgst": null,
+        "wshearHgt": null,
+        "wshearDir": null,
+        "wshearSpd": null,
+        "visib": 4,
+        "altim": null,
+        "vertVis": null,
+        "wxString": "HZ",
+        "notDecoded": null,
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 2000,
+            "type": null
+          }
+        ],
+        "icgTurb": [],
+        "temp": []
+      },
+      {
+        "timeFrom": 1796382000,
+        "timeTo": 1796392800,
+        "timeBec": null,
+        "fcstChange": "TEMPO",
+        "probability": null,
+        "wdir": null,
+        "wspd": null,
+        "wgst": null,
+        "wshearHgt": null,
+        "wshearDir": null,
+        "wshearSpd": null,
+        "visib": 1,
+        "altim": null,
+        "vertVis": null,
+        "wxString": "BR",
+        "notDecoded": null,
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 600,
+            "type": null
+          },
+          {
+            "cover": "OVC",
+            "base": 2000,
+            "type": null
+          }
+        ],
+        "icgTurb": [],
+        "temp": []
+      },
+      {
+        "timeFrom": 1796396400,
+        "timeTo": 1796414400,
+        "timeBec": null,
+        "fcstChange": "FM",
+        "probability": null,
+        "wdir": 150,
+        "wspd": 4,
+        "wgst": null,
+        "wshearHgt": null,
+        "wshearDir": null,
+        "wshearSpd": null,
+        "visib": 5,
+        "altim": null,
+        "vertVis": null,
+        "wxString": "HZ",
+        "notDecoded": null,
+        "clouds": [
+          {
+            "cover": "SCT",
+            "base": 3000,
+            "type": null
+          }
+        ],
+        "icgTurb": [],
+        "temp": []
+      },
+      {
+        "timeFrom": 1796414400,
+        "timeTo": 1796439600,
+        "timeBec": null,
+        "fcstChange": "FM",
+        "probability": null,
+        "wdir": 150,
+        "wspd": 10,
+        "wgst": null,
+        "wshearHgt": null,
+        "wshearDir": null,
+        "wshearSpd": null,
+        "visib": "6+",
+        "altim": null,
+        "vertVis": null,
+        "wxString": null,
+        "notDecoded": null,
+        "clouds": [
+          {
+            "cover": "SKC",
+            "base": null,
+            "type": null
+          }
+        ],
+        "icgTurb": [],
+        "temp": []
+      },
+      {
+        "timeFrom": 1796439600,
+        "timeTo": 1796450400,
+        "timeBec": null,
+        "fcstChange": "FM",
+        "probability": null,
+        "wdir": 150,
+        "wspd": 5,
+        "wgst": null,
+        "wshearHgt": null,
+        "wshearDir": null,
+        "wshearSpd": null,
+        "visib": 3,
+        "altim": null,
+        "vertVis": null,
+        "wxString": "BR",
+        "notDecoded": null,
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 1000,
+            "type": null
+          }
+        ],
+        "icgTurb": [],
+        "temp": []
+      }
+    ]
+  }
+]

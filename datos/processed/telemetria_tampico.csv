@@ -1,0 +1,20 @@
+timestamp,modulo,detalle,latencia_seg
+2026-12-06 17:42:34,Radar en Vivo (Streaming),3 vuelos [TAM_TODOS] (En vivo (FlightRadar24 · TAM)),0.393
+2026-12-06 17:42:37,Mapa Geoespacial,Renderizado 2026 de 15 rutas activas,0.05
+2026-12-06 17:42:40,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 26°C | Visib: 4 mi,0.394
+2026-12-06 17:43:18,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 26°C | Visib: 4 mi,0.313
+2026-12-06 21:51:32,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 25°C | Visib: 4 mi,0.353
+2026-12-06 21:51:46,Radar en Vivo (Streaming),3 vuelos [TAM_TODOS] (En vivo (FlightRadar24 · TAM)),0.343
+2026-12-06 21:53:05,Mapa Geoespacial,Renderizado 2026 de 15 rutas activas,0.036
+2026-12-06 21:59:16,Radar en Vivo (Streaming),3 vuelos [TAM_TODOS] (En vivo (FlightRadar24 · TAM)),0.367
+2026-12-06 21:59:34,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 24°C | Visib: 4 mi,0.363
+2026-12-06 21:59:57,Asistente IA,Gemini (gemini-3.5-flash-lite) (1 herramienta),6.408
+2026-12-06 22:00:28,Asistente IA,Gemini (gemini-3.5-flash-lite) (1 herramienta),3.557
+2026-12-06 22:00:53,Asistente IA,Gemini (gemini-3.5-flash-lite) (2 herramientas),5.946
+2026-12-06 22:01:42,Asistente IA,Gemini (gemini-3.5-flash-lite),3.431
+2026-12-06 22:01:56,Asistente IA,Gemini (gemini-3.5-flash-lite) (1 herramienta),5.315
+2026-12-06 22:12:26,Radar en Vivo (Streaming),1 vuelos [TAM_TODOS] (En vivo (FlightRadar24 · TAM)),0.363
+2026-12-06 22:12:30,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 24°C | Visib: 4 mi,0.309
+2026-12-06 22:12:52,Asistente IA,Gemini (gemini-3.5-flash-lite) (1 herramienta),5.633
+2026-12-08 22:21:44,Radar en Vivo (Streaming),1 vuelos [TAM_TODOS] (En vivo (FlightRadar24 · TAM)),0.699
+2026-12-08 22:23:52,Clima METAR / TAF,MMTM (En vivo (NOAA)) Temp: 20°C | Visib: 10+ mi,0.393

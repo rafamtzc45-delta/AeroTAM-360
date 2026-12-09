@@ -1,0 +1,121 @@
+﻿anio,ciudad_conectada,tipo_servicio,vuelos,pasajeros,carga_kg
+2018,AGUASCALIENTES,Fletamento Nacional,1,46,0.0
+2018,CANCUN,Regular Nacional,340,50499,0.0
+2018,CIUDAD DEL CARMEN,Regular Nacional,517,17136,0.0
+2018,GUADALAJARA,Regular Nacional,433,28894,0.0
+2018,HOUSTON,Regular Internacional,724,27743,0.0
+2018,LAREDO,Regular Internacional,1,44,0.0
+2018,MERIDA,Regular Nacional,1,48,0.0
+2018,MEXICO,Regular Nacional,4975,417690,548467.0
+2018,MONTERREY,Regular Nacional,1548,128017,0.0
+2018,QUERETARO,Fletamento Nacional,2,0,1179.36
+2018,QUERETARO,Regular Nacional,112,2873,0.0
+2018,TOLUCA,Fletamento Nacional,1,12,0.0
+2018,TORREON,Fletamento Nacional,2,78,0.0
+2018,VERACRUZ,Regular Nacional,712,18498,0.0
+2018,VILLAHERMOSA,Regular Nacional,218,30745,0.0
+2019,CANCUN,Regular Nacional,332,49734,0.0
+2019,CIUDAD DEL CARMEN,Regular Nacional,555,17202,0.0
+2019,GUADALAJARA,Regular Nacional,208,25334,0.0
+2019,HOUSTON,Regular Internacional,724,28596,0.0
+2019,LA HABANA,Regular Internacional,1,62,0.0
+2019,MEXICO,Regular Nacional,4773,418907,645573.0
+2019,MONTERREY,Regular Nacional,1402,128964,0.0
+2019,QUERETARO,Regular Nacional,254,4978,0.0
+2019,TORREON,Regular Nacional,1,34,0.0
+2019,VERACRUZ,Regular Nacional,701,16544,0.0
+2019,VILLAHERMOSA,Regular Nacional,296,39560,0.0
+2020,AGUASCALIENTES,Fletamento Nacional,1,0,150.0
+2020,CANCUN,Regular Nacional,168,23347,0.0
+2020,CIUDAD DEL CARMEN,Regular Nacional,547,13367,0.0
+2020,GUADALAJARA,Regular Nacional,48,5409,0.0
+2020,HERMOSILLO,Fletamento Nacional,2,0,16492.0
+2020,HOUSTON,Regular Internacional,272,9105,0.0
+2020,MERIDA,Regular Nacional,2,12,0.0
+2020,MEXICO,Regular Nacional,2109,152257,294797.0
+2020,MONTERREY,Regular Nacional,648,44226,0.0
+2020,QUERETARO,Regular Nacional,132,1904,0.0
+2020,SAN PEDRO SULA,Fletamento Internacional,7,832,0.0
+2020,TOLUCA,Fletamento Nacional,2,43,0.0
+2020,VERACRUZ,Regular Nacional,168,3443,0.0
+2020,VILLAHERMOSA,Regular Nacional,78,10235,0.0
+2021,CANCUN,Regular Nacional,324,42942,1993.0
+2021,CIUDAD DEL CARMEN,Regular Nacional,553,15127,0.0
+2021,HOUSTON,Regular Internacional,679,26772,0.0
+2021,MEXICO,Fletamento Nacional,10,235,0.0
+2021,MEXICO,Regular Nacional,3054,237773,261480.0
+2021,MONTERREY,Regular Nacional,1006,64514,270.0
+2021,NUEVO LAREDO,Fletamento Nacional,1,0,628.0
+2021,QUERETARO,Regular Nacional,22,226,0.0
+2021,REYNOSA,Fletamento Nacional,83,0,122949.0
+2021,SAN LUIS POTOSI,Fletamento Nacional,1,0,2000.0
+2021,TAPACHULA,Fletamento Nacional,6,825,0.0
+2021,TOLUCA,Fletamento Nacional,77,89,189634.5
+2021,VERACRUZ,Fletamento Nacional,9,0,34757.0
+2021,VERACRUZ,Regular Nacional,2,12,0.0
+2021,VILLAHERMOSA,Fletamento Nacional,5,698,0.0
+2022,CANCUN,Regular Nacional,313,47309,0.0
+2022,CIUDAD DEL CARMEN,Regular Nacional,356,12435,0.0
+2022,FREEPORT,Fletamento Internacional,2,83,0.0
+2022,HOUSTON,Regular Internacional,720,33831,0.0
+2022,LAREDO,Fletamento Internacional,4,0,50777.0
+2022,MEXICO,Regular Nacional,3693,309530,305098.0
+2022,MONTERREY,Regular Nacional,897,86194,275.0
+2022,QUERETARO,Regular Nacional,1,30,0.0
+2022,SALTILLO,Fletamento Nacional,4,0,7590.0
+2022,TOLUCA,Fletamento Nacional,1,48,0.0
+2022,TORREON,Fletamento Nacional,2,85,0.0
+2023,CANCUN,Regular Nacional,292,47350,0.0
+2023,CIUDAD DEL CARMEN,Regular Nacional,246,7364,0.0
+2023,HOUSTON,Regular Internacional,723,43026,0.0
+2023,MATAMOROS,Regular Nacional,149,600,0.0
+2023,MEXICO,Fletamento Nacional,3,15,0.0
+2023,MEXICO,Regular Nacional,3721,341378,390679.0
+2023,MONTERREY,Regular Nacional,985,112445,3.0
+2023,POZA RICA,Regular Nacional,18,90,0.0
+2023,REYNOSA,Regular Nacional,92,432,0.0
+2023,SALTILLO,Fletamento Nacional,3,0,7289.0
+2023,SAN LUIS POTOSI,Regular Nacional,2,46,0.0
+2023,TOLUCA,Fletamento Nacional,4,137,0.0
+2023,VERACRUZ,Regular Nacional,220,636,0.0
+2023,VILLAHERMOSA,Fletamento Nacional,7,709,0.0
+2024,CANCUN,Regular Nacional,293,43502,0.0
+2024,CIUDAD DEL CARMEN,Regular Nacional,4,150,0.0
+2024,CIUDAD VICTORIA,Regular Nacional,21,55,0.0
+2024,GUADALAJARA,Regular Nacional,135,4607,0.0
+2024,HOUSTON,Regular Internacional,719,42620,0.0
+2024,LAREDO,Fletamento Internacional,1,28,0.0
+2024,MATAMOROS,Regular Nacional,138,575,0.0
+2024,MEXICO,Fletamento Nacional,1,5,0.0
+2024,MEXICO,Regular Nacional,2873,296067,391544.0
+2024,MONTERREY,Regular Nacional,680,108674,0.0
+2024,POZA RICA,Regular Nacional,25,82,0.0
+2024,REYNOSA,Regular Nacional,36,113,0.0
+2024,SAN LUIS POTOSI,Fletamento Nacional,1,38,0.0
+2024,SANTA LUCÍA,Regular Nacional,415,43791,0.0
+2024,TOLUCA,Fletamento Nacional,1,34,0.0
+2024,VERACRUZ,Regular Nacional,101,296,0.0
+2024,VILLAHERMOSA,Fletamento Nacional,1,95,0.0
+2025,CANCUN,Regular Nacional,246,38256,0.0
+2025,DALLAS-FORT WORTH,Regular Internacional,596,28315,0.0
+2025,GUADALAJARA,Regular Nacional,540,19593,0.0
+2025,HOUSTON,Regular Internacional,1266,54226,0.0
+2025,MEXICO,Regular Nacional,2757,277025,372020.0
+2025,MONTERREY,Regular Nacional,786,121795,0.0
+2025,SANTA LUCÍA,Regular Nacional,570,56919,0.0
+2025,VILLAHERMOSA,Regular Nacional,18,1912,0.0
+2026,CANCUN,Regular Nacional,216,34559,0.0
+2026,DALLAS-FORT WORTH,Regular Internacional,522,26571,0.0
+2026,GUADALAJARA,Regular Nacional,504,15490,0.0
+2026,HERMOSILLO,Fletamento Nacional,4,0,1890.0
+2026,HOUSTON,Regular Internacional,614,33389,0.0
+2026,MEXICO,Regular Nacional,2318,228142,289222.0
+2026,MONTERREY,Regular Nacional,1143,100910,14.0
+2026,SALTILLO,Fletamento Nacional,2,0,920.0
+2026,SAN LUIS POTOSI,Fletamento Nacional,1,0,70.0
+2026,SANTA LUCÍA,Regular Nacional,620,57125,0.0
+2026,TAPACHULA,Fletamento Nacional,76,0,41061.0
+2026,TOLUCA,Fletamento Nacional,4,200,0.0
+2026,VALLE DE ALLENDE,Fletamento Nacional,16,0,9524.0
+2026,VERACRUZ,Regular Nacional,44,124,0.0
+2026,VILLAHERMOSA,Regular Nacional,168,16554,14.0

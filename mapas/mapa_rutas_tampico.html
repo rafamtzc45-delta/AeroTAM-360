@@ -1,0 +1,2941 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_21f6ecc5def0749a2e4461538206ba84 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_21f6ecc5def0749a2e4461538206ba84" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_21f6ecc5def0749a2e4461538206ba84 = L.map(
+                "map_21f6ecc5def0749a2e4461538206ba84",
+                {
+                    center: [22.292622, -97.867058],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_21f6ecc5def0749a2e4461538206ba84);
+
+            
+
+        
+    
+            var tile_layer_6f57d33fbdd3b3159a8bcdffce4f8643 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6f57d33fbdd3b3159a8bcdffce4f8643.addTo(map_21f6ecc5def0749a2e4461538206ba84);
+        
+    
+            var tile_layer_61599ba516a8a7b46c23881f47648d53 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_61599ba516a8a7b46c23881f47648d53.addTo(map_21f6ecc5def0749a2e4461538206ba84);
+        
+    
+            var tile_layer_b7349e085de9a5a565ca95d586afae0d = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b7349e085de9a5a565ca95d586afae0d.addTo(map_21f6ecc5def0749a2e4461538206ba84);
+        
+    
+            var feature_group_1879e390a754ebcedc348f052d689fc4 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_be324fafc97107cea60c04fbd5b691aa = L.polyline(
+                [[22.292622, -97.867058], [21.699589, -102.318372]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.160769043243091}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_be324fafc97107cea60c04fbd5b691aa.bindTooltip(
+                `<div>
+                     AGUASCALIENTES (AGU): 46 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d3b0deeab1a27d2a5145be5bc65ebc5e = L.circleMarker(
+                [21.699589, -102.318372],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5810253909907885, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_f97f7e0812ba2d7aa988829d35377bbc = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_c57b92b6cf1adddfe25ec637a725ad31 = $(`<div id="html_c57b92b6cf1adddfe25ec637a725ad31" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ AGUASCALIENTES (AGU)</b><br><i>Acumulado 2018–2026</i><br>Aguascalientes International Airport<br>Pasajeros: 46 | Vuelos: 2</div>`)[0];
+                popup_f97f7e0812ba2d7aa988829d35377bbc.setContent(html_c57b92b6cf1adddfe25ec637a725ad31);
+            
+        
+
+        circle_marker_d3b0deeab1a27d2a5145be5bc65ebc5e.bindPopup(popup_f97f7e0812ba2d7aa988829d35377bbc)
+        ;
+
+        
+    
+    
+            var poly_line_50ae4718a684813ed185567e8bd203c6 = L.polyline(
+                [[22.292622, -97.867058], [21.040817, -86.87347]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.8056029524290675}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_50ae4718a684813ed185567e8bd203c6.bindTooltip(
+                `<div>
+                     CANCUN (CUN): 377,498 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98b7f7a261c0b41f568d3cffdcb50a87 = L.circleMarker(
+                [21.040817, -86.87347],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.440803936572088, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_a0dc92cb8f61ce83dc8cb0c7f86bb4ea = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8f0b6c70f6b26cb8f596782f04c54408 = $(`<div id="html_8f0b6c70f6b26cb8f596782f04c54408" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CANCUN (CUN)</b><br><i>Acumulado 2018–2026</i><br>Cancún International Airport<br>Pasajeros: 377,498 | Vuelos: 2,524</div>`)[0];
+                popup_a0dc92cb8f61ce83dc8cb0c7f86bb4ea.setContent(html_8f0b6c70f6b26cb8f596782f04c54408);
+            
+        
+
+        circle_marker_98b7f7a261c0b41f568d3cffdcb50a87.bindPopup(popup_a0dc92cb8f61ce83dc8cb0c7f86bb4ea)
+        ;
+
+        
+    
+    
+            var poly_line_82dd149d1a570ef1850c7485561a1cbf = L.polyline(
+                [[22.292622, -97.867058], [18.651516, -91.799355]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.190498155268184}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_82dd149d1a570ef1850c7485561a1cbf.bindTooltip(
+                `<div>
+                     CIUDAD DEL CARMEN (CME): 82,781 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_25f85a7382cdf112bbdd0c3bda6d44f2 = L.circleMarker(
+                [18.651516, -91.799355],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.620664207024245, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_54c34d95dfa3faef0ae6182ea3dcb727 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b0c1ca1afb255ba4aa164eba0a4240d0 = $(`<div id="html_b0c1ca1afb255ba4aa164eba0a4240d0" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CIUDAD DEL CARMEN (CME)</b><br><i>Acumulado 2018–2026</i><br>Ciudad del Carmen International Airport<br>Pasajeros: 82,781 | Vuelos: 2,778</div>`)[0];
+                popup_54c34d95dfa3faef0ae6182ea3dcb727.setContent(html_b0c1ca1afb255ba4aa164eba0a4240d0);
+            
+        
+
+        circle_marker_25f85a7382cdf112bbdd0c3bda6d44f2.bindPopup(popup_54c34d95dfa3faef0ae6182ea3dcb727)
+        ;
+
+        
+    
+    
+            var poly_line_597ffce9d20e65ad7e4c4d255a7461e7 = L.polyline(
+                [[22.292622, -97.867058], [23.7033, -98.956497]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.231793104315065}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_597ffce9d20e65ad7e4c4d255a7461e7.bindTooltip(
+                `<div>
+                     CIUDAD VICTORIA (CVM): 55 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c0d1224ec666d096c0c9e69ff52b2516 = L.circleMarker(
+                [23.7033, -98.956497],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.675724139086753, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_363277af0d8769975f85cf7d8b4abb02 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4699173ec8ce7d06b29c9aaa5d740d80 = $(`<div id="html_4699173ec8ce7d06b29c9aaa5d740d80" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CIUDAD VICTORIA (CVM)</b><br><i>Acumulado 2018–2026</i><br>General Pedro Jose Mendez International Airport<br>Pasajeros: 55 | Vuelos: 21</div>`)[0];
+                popup_363277af0d8769975f85cf7d8b4abb02.setContent(html_4699173ec8ce7d06b29c9aaa5d740d80);
+            
+        
+
+        circle_marker_c0d1224ec666d096c0c9e69ff52b2516.bindPopup(popup_363277af0d8769975f85cf7d8b4abb02)
+        ;
+
+        
+    
+    
+            var poly_line_c04e04a69b447ffa3b5e67b3a21f86bf = L.polyline(
+                [[22.292622, -97.867058], [32.896801, -97.038002]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.023914086320449}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_c04e04a69b447ffa3b5e67b3a21f86bf.bindTooltip(
+                `<div>
+                     DALLAS-FORT WORTH (DFW): 54,886 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd0d671efdbd6a38e594c4e0a23e3a3c = L.circleMarker(
+                [32.896801, -97.038002],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.398552115093931, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_762f5fcd882f38ca48900271eae1afda = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3ae73558ab8792b79c7e0bbe7d236c7a = $(`<div id="html_3ae73558ab8792b79c7e0bbe7d236c7a" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ DALLAS-FORT WORTH (DFW)</b><br><i>Acumulado 2018–2026</i><br>Dallas Fort Worth International Airport<br>Pasajeros: 54,886 | Vuelos: 1,118</div>`)[0];
+                popup_762f5fcd882f38ca48900271eae1afda.setContent(html_3ae73558ab8792b79c7e0bbe7d236c7a);
+            
+        
+
+        circle_marker_fd0d671efdbd6a38e594c4e0a23e3a3c.bindPopup(popup_762f5fcd882f38ca48900271eae1afda)
+        ;
+
+        
+    
+    
+            var poly_line_eba3b6d815c8512220941aff81ef395d = L.polyline(
+                [[22.292622, -97.867058], [26.5587, -78.6956]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.3961601505471}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_eba3b6d815c8512220941aff81ef395d.bindTooltip(
+                `<div>
+                     FREEPORT (FPO): 83 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44fa46cf75d2e72e5ea28fcae3088e09 = L.circleMarker(
+                [26.5587, -78.6956],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.8948802007294665, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_4591e9c6c09431f150b43926e4060f19 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4fcb0548b654a301aa66aeff386128a2 = $(`<div id="html_4fcb0548b654a301aa66aeff386128a2" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ FREEPORT (FPO)</b><br><i>Acumulado 2018–2026</i><br>Grand Bahama Intl Airport<br>Pasajeros: 83 | Vuelos: 2</div>`)[0];
+                popup_4591e9c6c09431f150b43926e4060f19.setContent(html_4fcb0548b654a301aa66aeff386128a2);
+            
+        
+
+        circle_marker_44fa46cf75d2e72e5ea28fcae3088e09.bindPopup(popup_4591e9c6c09431f150b43926e4060f19)
+        ;
+
+        
+    
+    
+            var poly_line_0033d3130ca3b8e7793626109f33e222 = L.polyline(
+                [[22.292622, -97.867058], [20.523342, -103.310108]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.264365045991477}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_0033d3130ca3b8e7793626109f33e222.bindTooltip(
+                `<div>
+                     GUADALAJARA (GDL): 99,327 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79eaa18c0421dc33a21251acb0a48afc = L.circleMarker(
+                [20.523342, -103.310108],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.719153394655303, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_6164f9eed14385264816d97ba99ebab5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_411ed514f54dfc390c24509a21a9e59f = $(`<div id="html_411ed514f54dfc390c24509a21a9e59f" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ GUADALAJARA (GDL)</b><br><i>Acumulado 2018–2026</i><br>Guadalajara International Airport<br>Pasajeros: 99,327 | Vuelos: 1,868</div>`)[0];
+                popup_6164f9eed14385264816d97ba99ebab5.setContent(html_411ed514f54dfc390c24509a21a9e59f);
+            
+        
+
+        circle_marker_79eaa18c0421dc33a21251acb0a48afc.bindPopup(popup_6164f9eed14385264816d97ba99ebab5)
+        ;
+
+        
+    
+    
+            var poly_line_650e097a684ca8b4d34e0a351ba447c8 = L.polyline(
+                [[22.292622, -97.867058], [29.092811, -111.053015]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_650e097a684ca8b4d34e0a351ba447c8.bindTooltip(
+                `<div>
+                     HERMOSILLO (HMO): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03106f3b70d7388268b58b33d37b0fc7 = L.circleMarker(
+                [29.092811, -111.053015],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_8f6b56f5227374e6378d3db5596d7ea4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5bad9f05071a1341b861dd4e53a000ea = $(`<div id="html_5bad9f05071a1341b861dd4e53a000ea" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HERMOSILLO (HMO)</b><br><i>Acumulado 2018–2026</i><br>General Ignacio L. Pesqueira International Airport<br>Pasajeros: 0 | Vuelos: 6</div>`)[0];
+                popup_8f6b56f5227374e6378d3db5596d7ea4.setContent(html_5bad9f05071a1341b861dd4e53a000ea);
+            
+        
+
+        circle_marker_03106f3b70d7388268b58b33d37b0fc7.bindPopup(popup_8f6b56f5227374e6378d3db5596d7ea4)
+        ;
+
+        
+    
+    
+            var poly_line_f8307997758321232c42f527d59a8106 = L.polyline(
+                [[22.292622, -97.867058], [29.9844, -95.3414]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.711517955023098}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_f8307997758321232c42f527d59a8106.bindTooltip(
+                `<div>
+                     HOUSTON (IAH): 299,308 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b08c5173f9b7582edd217afeaebbeb00 = L.circleMarker(
+                [29.9844, -95.3414],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.315357273364132, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_ecbc356d51d2d7c8cc755333cb224e62 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_dd794c550fb1351e041bfc2e3e34aebc = $(`<div id="html_dd794c550fb1351e041bfc2e3e34aebc" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HOUSTON (IAH)</b><br><i>Acumulado 2018–2026</i><br>George Bush Intercontinental Airport<br>Pasajeros: 299,308 | Vuelos: 6,441</div>`)[0];
+                popup_ecbc356d51d2d7c8cc755333cb224e62.setContent(html_dd794c550fb1351e041bfc2e3e34aebc);
+            
+        
+
+        circle_marker_b08c5173f9b7582edd217afeaebbeb00.bindPopup(popup_ecbc356d51d2d7c8cc755333cb224e62)
+        ;
+
+        
+    
+    
+            var poly_line_19e6883a4fdd2f1dad81466cfb6b851b = L.polyline(
+                [[22.292622, -97.867058], [22.9892, -82.4091]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.2795398753193843}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_19e6883a4fdd2f1dad81466cfb6b851b.bindTooltip(
+                `<div>
+                     LA HABANA (HAV): 62 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_935fadd4b9f9ea6e05a800a9f8534425 = L.circleMarker(
+                [22.9892, -82.4091],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.739386500425846, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_94d5e5ad00d2c3f897eec42dbe7b5f53 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_6ea4c30c5fe3eb63bacda790abbf6aee = $(`<div id="html_6ea4c30c5fe3eb63bacda790abbf6aee" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ LA HABANA (HAV)</b><br><i>Acumulado 2018–2026</i><br>José Martí Intl Airport<br>Pasajeros: 62 | Vuelos: 1</div>`)[0];
+                popup_94d5e5ad00d2c3f897eec42dbe7b5f53.setContent(html_6ea4c30c5fe3eb63bacda790abbf6aee);
+            
+        
+
+        circle_marker_935fadd4b9f9ea6e05a800a9f8534425.bindPopup(popup_94d5e5ad00d2c3f897eec42dbe7b5f53)
+        ;
+
+        
+    
+    
+            var poly_line_30cf91247fc40c96f80bef7528e999c9 = L.polyline(
+                [[22.292622, -97.867058], [27.5438, -99.4616]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.3392622231054783}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_30cf91247fc40c96f80bef7528e999c9.bindTooltip(
+                `<div>
+                     LAREDO (LRD): 72 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3eda5ac7929661857d4436cceef5b47 = L.circleMarker(
+                [27.5438, -99.4616],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.81901629747397, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_c537c41f2fd19a5609f7fa99d46c80ef = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_dc32f94841d72f24ad258e26fec39a43 = $(`<div id="html_dc32f94841d72f24ad258e26fec39a43" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ LAREDO (LRD)</b><br><i>Acumulado 2018–2026</i><br>Laredo Intl Airport<br>Pasajeros: 72 | Vuelos: 6</div>`)[0];
+                popup_c537c41f2fd19a5609f7fa99d46c80ef.setContent(html_dc32f94841d72f24ad258e26fec39a43);
+            
+        
+
+        circle_marker_c3eda5ac7929661857d4436cceef5b47.bindPopup(popup_c537c41f2fd19a5609f7fa99d46c80ef)
+        ;
+
+        
+    
+    
+            var poly_line_623c8ee76114ef4bad87f86cf219366f = L.polyline(
+                [[22.292622, -97.867058], [25.7698993683, -97.5252990723]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.465978611942663}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_623c8ee76114ef4bad87f86cf219366f.bindTooltip(
+                `<div>
+                     MATAMOROS (MAM): 1,175 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf26f0170cb69f19d71d78427e25ccda = L.circleMarker(
+                [25.7698993683, -97.5252990723],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.32130481592355, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_da160168899321ad95e225cc1c1440d7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5af0b3cd9d73c1a981973d5cc9648224 = $(`<div id="html_5af0b3cd9d73c1a981973d5cc9648224" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MATAMOROS (MAM)</b><br><i>Acumulado 2018–2026</i><br>General Servando Canales International Airport<br>Pasajeros: 1,175 | Vuelos: 287</div>`)[0];
+                popup_da160168899321ad95e225cc1c1440d7.setContent(html_5af0b3cd9d73c1a981973d5cc9648224);
+            
+        
+
+        circle_marker_bf26f0170cb69f19d71d78427e25ccda.bindPopup(popup_da160168899321ad95e225cc1c1440d7)
+        ;
+
+        
+    
+    
+            var poly_line_125942084f1ff141f6ed502d5ddd7714 = L.polyline(
+                [[22.292622, -97.867058], [20.930485, -89.645462]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.2664619987631283}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_125942084f1ff141f6ed502d5ddd7714.bindTooltip(
+                `<div>
+                     MERIDA (MID): 60 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_34ce7b962497f5eebe1c14cd7a659e36 = L.circleMarker(
+                [20.930485, -89.645462],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.72194933168417, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_866a7b500e882f73505a25396ec7f007 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_817ec4c571a4311bc77dcf58af636c7e = $(`<div id="html_817ec4c571a4311bc77dcf58af636c7e" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MERIDA (MID)</b><br><i>Acumulado 2018–2026</i><br>Manuel Crescencio Rejón International Airport<br>Pasajeros: 60 | Vuelos: 3</div>`)[0];
+                popup_866a7b500e882f73505a25396ec7f007.setContent(html_817ec4c571a4311bc77dcf58af636c7e);
+            
+        
+
+        circle_marker_34ce7b962497f5eebe1c14cd7a659e36.bindPopup(popup_866a7b500e882f73505a25396ec7f007)
+        ;
+
+        
+    
+    
+            var poly_line_b4499c8aa553982c07c087dc95cd1b44 = L.polyline(
+                [[22.292622, -97.867058], [19.435822, -99.07033]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.6}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_b4499c8aa553982c07c087dc95cd1b44.bindTooltip(
+                `<div>
+                     MEXICO (MEX): 2,679,024 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a464de7fda63fba9c06f7a52ca053cc = L.circleMarker(
+                [19.435822, -99.07033],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_53fe3cea674b25614c61c3c33ba81d26 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_bc076711403941c04526e998d0bae913 = $(`<div id="html_bc076711403941c04526e998d0bae913" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MEXICO (MEX)</b><br><i>Acumulado 2018–2026</i><br>Mexico City Benito Juárez International Airport<br>Pasajeros: 2,679,024 | Vuelos: 30,287</div>`)[0];
+                popup_53fe3cea674b25614c61c3c33ba81d26.setContent(html_bc076711403941c04526e998d0bae913);
+            
+        
+
+        circle_marker_7a464de7fda63fba9c06f7a52ca053cc.bindPopup(popup_53fe3cea674b25614c61c3c33ba81d26)
+        ;
+
+        
+    
+    
+            var poly_line_1ddab9ebee10355db44cfd8d7ddf387f = L.polyline(
+                [[22.292622, -97.867058], [25.778521, -100.106989]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.1558837731729295}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_1ddab9ebee10355db44cfd8d7ddf387f.bindTooltip(
+                `<div>
+                     MONTERREY (MTY): 895,739 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be67ee57e876822cfd7907f80e72f105 = L.circleMarker(
+                [25.778521, -100.106989],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.907845030897239, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_88ba978c96fa071d90dd5de9bdda2742 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f952fe5e80fb835b6d58c22e9bc6f522 = $(`<div id="html_f952fe5e80fb835b6d58c22e9bc6f522" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MONTERREY (MTY)</b><br><i>Acumulado 2018–2026</i><br>Monterrey International Airport<br>Pasajeros: 895,739 | Vuelos: 9,095</div>`)[0];
+                popup_88ba978c96fa071d90dd5de9bdda2742.setContent(html_f952fe5e80fb835b6d58c22e9bc6f522);
+            
+        
+
+        circle_marker_be67ee57e876822cfd7907f80e72f105.bindPopup(popup_88ba978c96fa071d90dd5de9bdda2742)
+        ;
+
+        
+    
+    
+            var poly_line_b84cfa765bdbb6e13b555dc728fd8866 = L.polyline(
+                [[22.292622, -97.867058], [27.443899, -99.570503]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_b84cfa765bdbb6e13b555dc728fd8866.bindTooltip(
+                `<div>
+                     NUEVO LAREDO (NLD): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f130d36d5b35a38df8f770189abb9dab = L.circleMarker(
+                [27.443899, -99.570503],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_878a9ace7d5e40925db54ccd6fbd49a4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a3e229b30d39f00957ab2696ea1b7c02 = $(`<div id="html_a3e229b30d39f00957ab2696ea1b7c02" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ NUEVO LAREDO (NLD)</b><br><i>Acumulado 2018–2026</i><br>Quetzalcóatl International Airport<br>Pasajeros: 0 | Vuelos: 1</div>`)[0];
+                popup_878a9ace7d5e40925db54ccd6fbd49a4.setContent(html_a3e229b30d39f00957ab2696ea1b7c02);
+            
+        
+
+        circle_marker_f130d36d5b35a38df8f770189abb9dab.bindPopup(popup_878a9ace7d5e40925db54ccd6fbd49a4)
+        ;
+
+        
+    
+    
+            var poly_line_96723cf666bb86bf00f4c3d35e153df6 = L.polyline(
+                [[22.292622, -97.867058], [20.6026992798, -97.4608001709]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.689036271732696}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_96723cf666bb86bf00f4c3d35e153df6.bindTooltip(
+                `<div>
+                     POZA RICA (PAZ): 172 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_611d7f975f39052aa256015caa26741e = L.circleMarker(
+                [20.6026992798, -97.4608001709],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.285381695643595, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_1404906902d3bbd55a7259214e4c9a8e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_08b80c61cf4ec885dbd022b77b24fbf1 = $(`<div id="html_08b80c61cf4ec885dbd022b77b24fbf1" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ POZA RICA (PAZ)</b><br><i>Acumulado 2018–2026</i><br>El Tajín National Airport<br>Pasajeros: 172 | Vuelos: 43</div>`)[0];
+                popup_1404906902d3bbd55a7259214e4c9a8e.setContent(html_08b80c61cf4ec885dbd022b77b24fbf1);
+            
+        
+
+        circle_marker_611d7f975f39052aa256015caa26741e.bindPopup(popup_1404906902d3bbd55a7259214e4c9a8e)
+        ;
+
+        
+    
+    
+            var poly_line_43aec5a1b3fb3502a198ef9007266a58 = L.polyline(
+                [[22.292622, -97.867058], [20.618779, -100.186449]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.334164873035833}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_43aec5a1b3fb3502a198ef9007266a58.bindTooltip(
+                `<div>
+                     QUERETARO (QRO): 10,011 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a29da2cbd8b4f9284c15a05a1285caa = L.circleMarker(
+                [20.618779, -100.186449],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.478886497381112, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_dd4bdba66887d77197e5446b2478914e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b141d7ee1ef39829ca830373574f35ef = $(`<div id="html_b141d7ee1ef39829ca830373574f35ef" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ QUERETARO (QRO)</b><br><i>Acumulado 2018–2026</i><br>Querétaro Intercontinental Airport<br>Pasajeros: 10,011 | Vuelos: 523</div>`)[0];
+                popup_dd4bdba66887d77197e5446b2478914e.setContent(html_b141d7ee1ef39829ca830373574f35ef);
+            
+        
+
+        circle_marker_0a29da2cbd8b4f9284c15a05a1285caa.bindPopup(popup_dd4bdba66887d77197e5446b2478914e)
+        ;
+
+        
+    
+    
+            var poly_line_6562545c19132642a3953e0dccf9fec1 = L.polyline(
+                [[22.292622, -97.867058], [26.0089, -98.2285]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.154949473711089}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_6562545c19132642a3953e0dccf9fec1.bindTooltip(
+                `<div>
+                     REYNOSA (REX): 545 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4878f82e40d3fea55a2bb7650021b0f6 = L.circleMarker(
+                [26.0089, -98.2285],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.906599298281453, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_0ed702b5f670a229cc12d13e18566a88 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e6d98f0f481c831ba5e8bb2d21e5a1a5 = $(`<div id="html_e6d98f0f481c831ba5e8bb2d21e5a1a5" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ REYNOSA (REX)</b><br><i>Acumulado 2018–2026</i><br>General Lucio Blanco International Airport<br>Pasajeros: 545 | Vuelos: 211</div>`)[0];
+                popup_0ed702b5f670a229cc12d13e18566a88.setContent(html_e6d98f0f481c831ba5e8bb2d21e5a1a5);
+            
+        
+
+        circle_marker_4878f82e40d3fea55a2bb7650021b0f6.bindPopup(popup_0ed702b5f670a229cc12d13e18566a88)
+        ;
+
+        
+    
+    
+            var poly_line_3ddb45c2cecf2ded69460c10969d13bd = L.polyline(
+                [[22.292622, -97.867058], [25.53786, -100.928346]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_3ddb45c2cecf2ded69460c10969d13bd.bindTooltip(
+                `<div>
+                     SALTILLO (SLW): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_46a379d4bb273740e7ac3733f6c8defd = L.circleMarker(
+                [25.53786, -100.928346],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_aa63dad7c70c0dd1315389bf3d2c5e91 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_02c78dcfe97a52bcd548f4fc85c65310 = $(`<div id="html_02c78dcfe97a52bcd548f4fc85c65310" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SALTILLO (SLW)</b><br><i>Acumulado 2018–2026</i><br>Plan de Guadalupe International Airport<br>Pasajeros: 0 | Vuelos: 9</div>`)[0];
+                popup_aa63dad7c70c0dd1315389bf3d2c5e91.setContent(html_02c78dcfe97a52bcd548f4fc85c65310);
+            
+        
+
+        circle_marker_46a379d4bb273740e7ac3733f6c8defd.bindPopup(popup_aa63dad7c70c0dd1315389bf3d2c5e91)
+        ;
+
+        
+    
+    
+            var poly_line_4a3677bf942021797f8f5ebae75afb07 = L.polyline(
+                [[22.292622, -97.867058], [22.262026, -100.935692]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.400957591333736}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_4a3677bf942021797f8f5ebae75afb07.bindTooltip(
+                `<div>
+                     SAN LUIS POTOSI (SLP): 84 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91cce3c84061316880e82b8f7ad41f09 = L.circleMarker(
+                [22.262026, -100.935692],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.9012767884449815, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_0b0e5896c8442ab293c6ca661ce820bf = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f04f7bcda96a65e4dcc84f9718ee1a27 = $(`<div id="html_f04f7bcda96a65e4dcc84f9718ee1a27" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SAN LUIS POTOSI (SLP)</b><br><i>Acumulado 2018–2026</i><br>Ponciano Arriaga International Airport<br>Pasajeros: 84 | Vuelos: 5</div>`)[0];
+                popup_0b0e5896c8442ab293c6ca661ce820bf.setContent(html_f04f7bcda96a65e4dcc84f9718ee1a27);
+            
+        
+
+        circle_marker_91cce3c84061316880e82b8f7ad41f09.bindPopup(popup_0b0e5896c8442ab293c6ca661ce820bf)
+        ;
+
+        
+    
+    
+            var poly_line_804e82dd324f82dbf420939322ad8a4c = L.polyline(
+                [[22.292622, -97.867058], [15.4526, -87.9236]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.326187515200821}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_804e82dd324f82dbf420939322ad8a4c.bindTooltip(
+                `<div>
+                     SAN PEDRO SULA (SAP): 832 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_90664a3df80e223585667cfdf3368eae = L.circleMarker(
+                [15.4526, -87.9236],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.134916686934428, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_8b5932f1c20d96087b3b2212f1bc3171 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0176b013a5e90362bdc52714e3d55fe3 = $(`<div id="html_0176b013a5e90362bdc52714e3d55fe3" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SAN PEDRO SULA (SAP)</b><br><i>Acumulado 2018–2026</i><br>Ramón Villeda Morales Intl<br>Pasajeros: 832 | Vuelos: 7</div>`)[0];
+                popup_8b5932f1c20d96087b3b2212f1bc3171.setContent(html_0176b013a5e90362bdc52714e3d55fe3);
+            
+        
+
+        circle_marker_90664a3df80e223585667cfdf3368eae.bindPopup(popup_8b5932f1c20d96087b3b2212f1bc3171)
+        ;
+
+        
+    
+    
+            var poly_line_96a9ce43cd11c92b8b80a5a83e733486 = L.polyline(
+                [[22.292622, -97.867058], [19.743824, -99.01507]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.45210782967024}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_96a9ce43cd11c92b8b80a5a83e733486.bindTooltip(
+                `<div>
+                     SANTA LUCÍA (NLU): 157,835 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0821a0f65e3173e55d2e2eac8b8d4d48 = L.circleMarker(
+                [19.743824, -99.01507],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.969477106226988, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_beb9977cf5c79174c15fafdd8285f5ff = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e1293ffce0e2c95be3f1a7a2254813cf = $(`<div id="html_e1293ffce0e2c95be3f1a7a2254813cf" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SANTA LUCÍA (NLU)</b><br><i>Acumulado 2018–2026</i><br>Felipe Ángeles International Airport<br>Pasajeros: 157,835 | Vuelos: 1,605</div>`)[0];
+                popup_beb9977cf5c79174c15fafdd8285f5ff.setContent(html_e1293ffce0e2c95be3f1a7a2254813cf);
+            
+        
+
+        circle_marker_0821a0f65e3173e55d2e2eac8b8d4d48.bindPopup(popup_beb9977cf5c79174c15fafdd8285f5ff)
+        ;
+
+        
+    
+    
+            var poly_line_550865052357c49ebd72f10a3f34deb3 = L.polyline(
+                [[22.292622, -97.867058], [14.794549, -92.369871]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.322766574939566}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_550865052357c49ebd72f10a3f34deb3.bindTooltip(
+                `<div>
+                     TAPACHULA (TAP): 825 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c6896f5a58ece01171ec573c07deb85 = L.circleMarker(
+                [14.794549, -92.369871],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.130355433252756, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_0996958d0682b2360200dfc53d062bbf = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4b1a59b3f10284ffdd5b65f38718dc9d = $(`<div id="html_4b1a59b3f10284ffdd5b65f38718dc9d" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TAPACHULA (TAP)</b><br><i>Acumulado 2018–2026</i><br>Tapachula International Airport<br>Pasajeros: 825 | Vuelos: 82</div>`)[0];
+                popup_0996958d0682b2360200dfc53d062bbf.setContent(html_4b1a59b3f10284ffdd5b65f38718dc9d);
+            
+        
+
+        circle_marker_2c6896f5a58ece01171ec573c07deb85.bindPopup(popup_0996958d0682b2360200dfc53d062bbf)
+        ;
+
+        
+    
+    
+            var poly_line_33839dcdc7fb94ef75c11b5296e055b9 = L.polyline(
+                [[22.292622, -97.867058], [19.3369, -99.56583]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.1680980538543775}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_33839dcdc7fb94ef75c11b5296e055b9.bindTooltip(
+                `<div>
+                     TOLUCA (TLC): 563 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e503a189756078af5eedc4a21da2dcfe = L.circleMarker(
+                [19.3369, -99.56583],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.924130738472504, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_3f78b8f7f9fd39f7017da83e86a924e4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e8ac58fb7af81f0dac742245ca4e79de = $(`<div id="html_e8ac58fb7af81f0dac742245ca4e79de" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TOLUCA (TLC)</b><br><i>Acumulado 2018–2026</i><br>Adolfo López Mateos International Airport<br>Pasajeros: 563 | Vuelos: 90</div>`)[0];
+                popup_3f78b8f7f9fd39f7017da83e86a924e4.setContent(html_e8ac58fb7af81f0dac742245ca4e79de);
+            
+        
+
+        circle_marker_e503a189756078af5eedc4a21da2dcfe.bindPopup(popup_3f78b8f7f9fd39f7017da83e86a924e4)
+        ;
+
+        
+    
+    
+            var poly_line_ce11cda78b707f22042e882ab93f8fce = L.polyline(
+                [[22.292622, -97.867058], [25.562265, -103.404608]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.7437524811373852}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_ce11cda78b707f22042e882ab93f8fce.bindTooltip(
+                `<div>
+                     TORREON (TRC): 197 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_06dfb214f55fbe858c6993f663d62fb5 = L.circleMarker(
+                [25.562265, -103.404608],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.358336641516514, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_beb359876d72481a756813462f1f91cf = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_292bc12040f9f63179cb9f1743e26461 = $(`<div id="html_292bc12040f9f63179cb9f1743e26461" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TORREON (TRC)</b><br><i>Acumulado 2018–2026</i><br>Francisco Sarabia Tinoco International Airport<br>Pasajeros: 197 | Vuelos: 5</div>`)[0];
+                popup_beb359876d72481a756813462f1f91cf.setContent(html_292bc12040f9f63179cb9f1743e26461);
+            
+        
+
+        circle_marker_06dfb214f55fbe858c6993f663d62fb5.bindPopup(popup_beb359876d72481a756813462f1f91cf)
+        ;
+
+        
+    
+    
+            var poly_line_3fdc9b2d33ae2d8134629ada46c7b98e = L.polyline(
+                [[22.292622, -97.867058], [26.935, -105.397]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_3fdc9b2d33ae2d8134629ada46c7b98e.bindTooltip(
+                `<div>
+                     VALLE DE ALLENDE (N/A): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69dcfa95faa17a956af2c1badd7c5cf5 = L.circleMarker(
+                [26.935, -105.397],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_8bdd704fe9cedc40e09de330aad3714f = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_325ce705bee82b694baac7ac7bac10f3 = $(`<div id="html_325ce705bee82b694baac7ac7bac10f3" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VALLE DE ALLENDE (N/A)</b><br><i>Acumulado 2018–2026</i><br>Aeródromo Valle de Allende<br>Pasajeros: 0 | Vuelos: 16</div>`)[0];
+                popup_8bdd704fe9cedc40e09de330aad3714f.setContent(html_325ce705bee82b694baac7ac7bac10f3);
+            
+        
+
+        circle_marker_69dcfa95faa17a956af2c1badd7c5cf5.bindPopup(popup_8bdd704fe9cedc40e09de330aad3714f)
+        ;
+
+        
+    
+    
+            var poly_line_44f26d51e672fd46dafd1236fe78fbfc = L.polyline(
+                [[22.292622, -97.867058], [19.139589, -96.188602]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.891107988998558}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_44f26d51e672fd46dafd1236fe78fbfc.bindTooltip(
+                `<div>
+                     VERACRUZ (VER): 39,553 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b06becf987efdea07504f407c1306d64 = L.circleMarker(
+                [19.139589, -96.188602],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.221477318664743, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_129ed4068a0c7b66b5e1fdf274e737ec = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_dafbe15aaee4dc8101c644989096d548 = $(`<div id="html_dafbe15aaee4dc8101c644989096d548" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VERACRUZ (VER)</b><br><i>Acumulado 2018–2026</i><br>General Heriberto Jara International Airport<br>Pasajeros: 39,553 | Vuelos: 1,957</div>`)[0];
+                popup_129ed4068a0c7b66b5e1fdf274e737ec.setContent(html_dafbe15aaee4dc8101c644989096d548);
+            
+        
+
+        circle_marker_b06becf987efdea07504f407c1306d64.bindPopup(popup_129ed4068a0c7b66b5e1fdf274e737ec)
+        ;
+
+        
+    
+    
+            var poly_line_fd40eb485461aad70583638a7b8fb7ed = L.polyline(
+                [[22.292622, -97.867058], [17.994283, -92.818199]],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2b6cb0", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.269156532960574}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+            poly_line_fd40eb485461aad70583638a7b8fb7ed.bindTooltip(
+                `<div>
+                     VILLAHERMOSA (VSA): 100,508 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e0377745452fa85d11f545d2a19cd6fa = L.circleMarker(
+                [17.994283, -92.818199],
+                {"bubblingMouseEvents": true, "color": "#2b6cb0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2b6cb0", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.725542043947431, "stroke": true, "weight": 3}
+            ).addTo(feature_group_1879e390a754ebcedc348f052d689fc4);
+        
+    
+        var popup_0573dcf546277b7de2fb4af04c0fd695 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fa6ef31f3b795f3081b1184912bc66ca = $(`<div id="html_fa6ef31f3b795f3081b1184912bc66ca" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VILLAHERMOSA (VSA)</b><br><i>Acumulado 2018–2026</i><br>Carlos Rovirosa Pérez International Airport<br>Pasajeros: 100,508 | Vuelos: 791</div>`)[0];
+                popup_0573dcf546277b7de2fb4af04c0fd695.setContent(html_fa6ef31f3b795f3081b1184912bc66ca);
+            
+        
+
+        circle_marker_e0377745452fa85d11f545d2a19cd6fa.bindPopup(popup_0573dcf546277b7de2fb4af04c0fd695)
+        ;
+
+        
+    
+    
+            feature_group_1879e390a754ebcedc348f052d689fc4.addTo(map_21f6ecc5def0749a2e4461538206ba84);
+        
+    
+            var feature_group_7df34c067f5d39b5e90567ec74ffc309 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_b93f20eb0b143b54c97cad97f2fd7148 = L.polyline(
+                [[22.292622, -97.867058], [21.040817, -86.87347]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.682192914594481}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_b93f20eb0b143b54c97cad97f2fd7148.bindTooltip(
+                `<div>
+                     CANCUN (CUN): 34,559 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be1bd1fb70f876958593e1c5354eaf6f = L.circleMarker(
+                [21.040817, -86.87347],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.276257219459307, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_280199ac032cf2e11a595537d0e4567e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_03b28e20b33a2b1a4fc24d5c53ddcf0e = $(`<div id="html_03b28e20b33a2b1a4fc24d5c53ddcf0e" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CANCUN (CUN)</b><br><i>2026 (Ene–Oct)</i><br>Cancún International Airport<br>Pasajeros: 34,559 | Vuelos: 216</div>`)[0];
+                popup_280199ac032cf2e11a595537d0e4567e.setContent(html_03b28e20b33a2b1a4fc24d5c53ddcf0e);
+            
+        
+
+        circle_marker_be1bd1fb70f876958593e1c5354eaf6f.bindPopup(popup_280199ac032cf2e11a595537d0e4567e)
+        ;
+
+        
+    
+    
+            var poly_line_7f2bdd36d413452b231f7d39a6f11522 = L.polyline(
+                [[22.292622, -97.867058], [32.896801, -97.038002]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.554370879854558}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_7f2bdd36d413452b231f7d39a6f11522.bindTooltip(
+                `<div>
+                     DALLAS-FORT WORTH (DFW): 26,571 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca060e5b58b800189500df26c0acf93a = L.circleMarker(
+                [32.896801, -97.038002],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.105827839806079, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_e1fb6457e3b883e6be54eb5c485eb38b = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4bb8a39109fe4035df549592d10043e7 = $(`<div id="html_4bb8a39109fe4035df549592d10043e7" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ DALLAS-FORT WORTH (DFW)</b><br><i>2026 (Ene–Oct)</i><br>Dallas Fort Worth International Airport<br>Pasajeros: 26,571 | Vuelos: 522</div>`)[0];
+                popup_e1fb6457e3b883e6be54eb5c485eb38b.setContent(html_4bb8a39109fe4035df549592d10043e7);
+            
+        
+
+        circle_marker_ca060e5b58b800189500df26c0acf93a.bindPopup(popup_e1fb6457e3b883e6be54eb5c485eb38b)
+        ;
+
+        
+    
+    
+            var poly_line_976bfa8ca4313f6e2fb279a5a6604567 = L.polyline(
+                [[22.292622, -97.867058], [20.523342, -103.310108]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.291956848423364}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_976bfa8ca4313f6e2fb279a5a6604567.bindTooltip(
+                `<div>
+                     GUADALAJARA (GDL): 15,490 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_04635ce7ae030140bcdb5ad72854ed1c = L.circleMarker(
+                [20.523342, -103.310108],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.755942464564487, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_771649af95ea0be332e41ca15d35b781 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_90d459f03e54c8a0dbcb12285d897eb5 = $(`<div id="html_90d459f03e54c8a0dbcb12285d897eb5" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ GUADALAJARA (GDL)</b><br><i>2026 (Ene–Oct)</i><br>Guadalajara International Airport<br>Pasajeros: 15,490 | Vuelos: 504</div>`)[0];
+                popup_771649af95ea0be332e41ca15d35b781.setContent(html_90d459f03e54c8a0dbcb12285d897eb5);
+            
+        
+
+        circle_marker_04635ce7ae030140bcdb5ad72854ed1c.bindPopup(popup_771649af95ea0be332e41ca15d35b781)
+        ;
+
+        
+    
+    
+            var poly_line_a4eedd22c43f5cdb351d299c02502279 = L.polyline(
+                [[22.292622, -97.867058], [29.092811, -111.053015]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_a4eedd22c43f5cdb351d299c02502279.bindTooltip(
+                `<div>
+                     HERMOSILLO (HMO): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7662a59d793d9f9bf094bbeaafbcedf9 = L.circleMarker(
+                [29.092811, -111.053015],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_6574f3f48f26f466eb6597add6067691 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_719032301de610b3d529d36a3b50f72a = $(`<div id="html_719032301de610b3d529d36a3b50f72a" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HERMOSILLO (HMO)</b><br><i>2026 (Ene–Oct)</i><br>General Ignacio L. Pesqueira International Airport<br>Pasajeros: 0 | Vuelos: 4</div>`)[0];
+                popup_6574f3f48f26f466eb6597add6067691.setContent(html_719032301de610b3d529d36a3b50f72a);
+            
+        
+
+        circle_marker_7662a59d793d9f9bf094bbeaafbcedf9.bindPopup(popup_6574f3f48f26f466eb6597add6067691)
+        ;
+
+        
+    
+    
+            var poly_line_163ff0cd9221c203f326ca1dc413e4de = L.polyline(
+                [[22.292622, -97.867058], [29.9844, -95.3414]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.665444049529183}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_163ff0cd9221c203f326ca1dc413e4de.bindTooltip(
+                `<div>
+                     HOUSTON (IAH): 33,389 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d638babf17bdcce4eb2cf7b74548f4e = L.circleMarker(
+                [29.9844, -95.3414],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.253925399372244, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_df81aa3f9f196e2ccce46c8da0a9c498 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_acd897414943741ba1b952ff6c96c703 = $(`<div id="html_acd897414943741ba1b952ff6c96c703" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HOUSTON (IAH)</b><br><i>2026 (Ene–Oct)</i><br>George Bush Intercontinental Airport<br>Pasajeros: 33,389 | Vuelos: 614</div>`)[0];
+                popup_df81aa3f9f196e2ccce46c8da0a9c498.setContent(html_acd897414943741ba1b952ff6c96c703);
+            
+        
+
+        circle_marker_6d638babf17bdcce4eb2cf7b74548f4e.bindPopup(popup_df81aa3f9f196e2ccce46c8da0a9c498)
+        ;
+
+        
+    
+    
+            var poly_line_2ba39f99433b32784f0f5607812e24e0 = L.polyline(
+                [[22.292622, -97.867058], [19.435822, -99.07033]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_2ba39f99433b32784f0f5607812e24e0.bindTooltip(
+                `<div>
+                     MEXICO (MEX): 228,142 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7836b4db4f6cf70f46a5c57a567944b5 = L.circleMarker(
+                [19.435822, -99.07033],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_1bf5505858c058af2ef650bb44ce1309 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5e12a40345a7f9d885a4cbebde60a64f = $(`<div id="html_5e12a40345a7f9d885a4cbebde60a64f" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MEXICO (MEX)</b><br><i>2026 (Ene–Oct)</i><br>Mexico City Benito Juárez International Airport<br>Pasajeros: 228,142 | Vuelos: 2,318</div>`)[0];
+                popup_1bf5505858c058af2ef650bb44ce1309.setContent(html_5e12a40345a7f9d885a4cbebde60a64f);
+            
+        
+
+        circle_marker_7836b4db4f6cf70f46a5c57a567944b5.bindPopup(popup_1bf5505858c058af2ef650bb44ce1309)
+        ;
+
+        
+    
+    
+            var poly_line_4028f3656a3a50517d9d1f535726573f = L.polyline(
+                [[22.292622, -97.867058], [25.778521, -100.106989]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.203297937150841}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_4028f3656a3a50517d9d1f535726573f.bindTooltip(
+                `<div>
+                     MONTERREY (MTY): 100,910 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbc2bd9327e4ba1b388b7cddd1439f06 = L.circleMarker(
+                [25.778521, -100.106989],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.971063916201121, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_663d35c140296e5ade17073ccc20bbe1 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1cf1613d2f2eaab60f7175e519288352 = $(`<div id="html_1cf1613d2f2eaab60f7175e519288352" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MONTERREY (MTY)</b><br><i>2026 (Ene–Oct)</i><br>Monterrey International Airport<br>Pasajeros: 100,910 | Vuelos: 1,143</div>`)[0];
+                popup_663d35c140296e5ade17073ccc20bbe1.setContent(html_1cf1613d2f2eaab60f7175e519288352);
+            
+        
+
+        circle_marker_bbc2bd9327e4ba1b388b7cddd1439f06.bindPopup(popup_663d35c140296e5ade17073ccc20bbe1)
+        ;
+
+        
+    
+    
+            var poly_line_ec3dbce07fdf4a3fb54299d841c38cfb = L.polyline(
+                [[22.292622, -97.867058], [25.53786, -100.928346]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_ec3dbce07fdf4a3fb54299d841c38cfb.bindTooltip(
+                `<div>
+                     SALTILLO (SLW): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0b545ce7851e21da6b3697910534a54d = L.circleMarker(
+                [25.53786, -100.928346],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_203aae64bebf9e28c7102f00cc78ec29 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fce0c2699d961257cb8c19b1ef55b583 = $(`<div id="html_fce0c2699d961257cb8c19b1ef55b583" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SALTILLO (SLW)</b><br><i>2026 (Ene–Oct)</i><br>Plan de Guadalupe International Airport<br>Pasajeros: 0 | Vuelos: 2</div>`)[0];
+                popup_203aae64bebf9e28c7102f00cc78ec29.setContent(html_fce0c2699d961257cb8c19b1ef55b583);
+            
+        
+
+        circle_marker_0b545ce7851e21da6b3697910534a54d.bindPopup(popup_203aae64bebf9e28c7102f00cc78ec29)
+        ;
+
+        
+    
+    
+            var poly_line_b307315f77197f56a6173aec0f45e907 = L.polyline(
+                [[22.292622, -97.867058], [22.262026, -100.935692]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_b307315f77197f56a6173aec0f45e907.bindTooltip(
+                `<div>
+                     SAN LUIS POTOSI (SLP): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_24a789593ad69690d0e83b41cc24d685 = L.circleMarker(
+                [22.262026, -100.935692],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_56be311cd8b8ce9d0989e2192bf1cd0e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_11c417391be4eb03847c5e6068001d44 = $(`<div id="html_11c417391be4eb03847c5e6068001d44" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SAN LUIS POTOSI (SLP)</b><br><i>2026 (Ene–Oct)</i><br>Ponciano Arriaga International Airport<br>Pasajeros: 0 | Vuelos: 1</div>`)[0];
+                popup_56be311cd8b8ce9d0989e2192bf1cd0e.setContent(html_11c417391be4eb03847c5e6068001d44);
+            
+        
+
+        circle_marker_24a789593ad69690d0e83b41cc24d685.bindPopup(popup_56be311cd8b8ce9d0989e2192bf1cd0e)
+        ;
+
+        
+    
+    
+            var poly_line_ccb76464cc806cd111c2cbcaec0f1d94 = L.polyline(
+                [[22.292622, -97.867058], [19.743824, -99.01507]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.926595651221518}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_ccb76464cc806cd111c2cbcaec0f1d94.bindTooltip(
+                `<div>
+                     SANTA LUCÍA (NLU): 57,125 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d75cf4211c537bd2e90ce287fa1f26ed = L.circleMarker(
+                [19.743824, -99.01507],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.602127534962024, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_6ab9a153c00d76c4acbf6d476d32ad8b = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2d453f93baf1bd7034988281f4025cc4 = $(`<div id="html_2d453f93baf1bd7034988281f4025cc4" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SANTA LUCÍA (NLU)</b><br><i>2026 (Ene–Oct)</i><br>Felipe Ángeles International Airport<br>Pasajeros: 57,125 | Vuelos: 620</div>`)[0];
+                popup_6ab9a153c00d76c4acbf6d476d32ad8b.setContent(html_2d453f93baf1bd7034988281f4025cc4);
+            
+        
+
+        circle_marker_d75cf4211c537bd2e90ce287fa1f26ed.bindPopup(popup_6ab9a153c00d76c4acbf6d476d32ad8b)
+        ;
+
+        
+    
+    
+            var poly_line_f1a82a7e05311e6b6fb0680a52159ae7 = L.polyline(
+                [[22.292622, -97.867058], [14.794549, -92.369871]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_f1a82a7e05311e6b6fb0680a52159ae7.bindTooltip(
+                `<div>
+                     TAPACHULA (TAP): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c00eb4884c3ffc1152141bf1bdeadb40 = L.circleMarker(
+                [14.794549, -92.369871],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_93146137d8ea47d4f27178ff22547a07 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_cfa72a0aacb213c7a0e8759487e47713 = $(`<div id="html_cfa72a0aacb213c7a0e8759487e47713" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TAPACHULA (TAP)</b><br><i>2026 (Ene–Oct)</i><br>Tapachula International Airport<br>Pasajeros: 0 | Vuelos: 76</div>`)[0];
+                popup_93146137d8ea47d4f27178ff22547a07.setContent(html_cfa72a0aacb213c7a0e8759487e47713);
+            
+        
+
+        circle_marker_c00eb4884c3ffc1152141bf1bdeadb40.bindPopup(popup_93146137d8ea47d4f27178ff22547a07)
+        ;
+
+        
+    
+    
+            var poly_line_998a991bd6945b9561abc7214e6e7b6a = L.polyline(
+                [[22.292622, -97.867058], [19.3369, -99.56583]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.179067207117117}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_998a991bd6945b9561abc7214e6e7b6a.bindTooltip(
+                `<div>
+                     TOLUCA (TLC): 200 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bbac780ca0a0a0d67de5348fb46a3e73 = L.circleMarker(
+                [19.3369, -99.56583],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.938756276156155, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_6e0420a89a698c37612b78b7993b5400 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_828575ab0b658444562bbb5b4e867f3c = $(`<div id="html_828575ab0b658444562bbb5b4e867f3c" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TOLUCA (TLC)</b><br><i>2026 (Ene–Oct)</i><br>Adolfo López Mateos International Airport<br>Pasajeros: 200 | Vuelos: 4</div>`)[0];
+                popup_6e0420a89a698c37612b78b7993b5400.setContent(html_828575ab0b658444562bbb5b4e867f3c);
+            
+        
+
+        circle_marker_bbac780ca0a0a0d67de5348fb46a3e73.bindPopup(popup_6e0420a89a698c37612b78b7993b5400)
+        ;
+
+        
+    
+    
+            var poly_line_4c39c4507349f4432baabdebf2db2b01 = L.polyline(
+                [[22.292622, -97.867058], [26.935, -105.397]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_4c39c4507349f4432baabdebf2db2b01.bindTooltip(
+                `<div>
+                     VALLE DE ALLENDE (N/A): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e95e05004d8a4261c44f15d3f8df3cb6 = L.circleMarker(
+                [26.935, -105.397],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_479c74be2eb05ba0c0b3078a26cc6e2e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_03ce2f40132b7bd1255c27b1023ab1c3 = $(`<div id="html_03ce2f40132b7bd1255c27b1023ab1c3" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VALLE DE ALLENDE (N/A)</b><br><i>2026 (Ene–Oct)</i><br>Aeródromo Valle de Allende<br>Pasajeros: 0 | Vuelos: 16</div>`)[0];
+                popup_479c74be2eb05ba0c0b3078a26cc6e2e.setContent(html_03ce2f40132b7bd1255c27b1023ab1c3);
+            
+        
+
+        circle_marker_e95e05004d8a4261c44f15d3f8df3cb6.bindPopup(popup_479c74be2eb05ba0c0b3078a26cc6e2e)
+        ;
+
+        
+    
+    
+            var poly_line_d9529ab937525bbda767a03c79272e42 = L.polyline(
+                [[22.292622, -97.867058], [19.139589, -96.188602]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.948072728502968}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_d9529ab937525bbda767a03c79272e42.bindTooltip(
+                `<div>
+                     VERACRUZ (VER): 124 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8fd9407b078f5d146d55d37e266d4f68 = L.circleMarker(
+                [19.139589, -96.188602],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.630763638003957, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_48746580489c81b54ecc0554dc8163e7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d63608a86a57b88b4c6b6e0084873da9 = $(`<div id="html_d63608a86a57b88b4c6b6e0084873da9" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VERACRUZ (VER)</b><br><i>2026 (Ene–Oct)</i><br>General Heriberto Jara International Airport<br>Pasajeros: 124 | Vuelos: 44</div>`)[0];
+                popup_48746580489c81b54ecc0554dc8163e7.setContent(html_d63608a86a57b88b4c6b6e0084873da9);
+            
+        
+
+        circle_marker_8fd9407b078f5d146d55d37e266d4f68.bindPopup(popup_48746580489c81b54ecc0554dc8163e7)
+        ;
+
+        
+    
+    
+            var poly_line_7f9c619e7e23b70b0b8c2bf6e7105a1a = L.polyline(
+                [[22.292622, -97.867058], [17.994283, -92.818199]],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2f855a", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.324262129293636}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+            poly_line_7f9c619e7e23b70b0b8c2bf6e7105a1a.bindTooltip(
+                `<div>
+                     VILLAHERMOSA (VSA): 16,554 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e629b96687d82401e81af3f05134cd2 = L.circleMarker(
+                [17.994283, -92.818199],
+                {"bubblingMouseEvents": true, "color": "#2f855a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2f855a", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.799016172391514, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7df34c067f5d39b5e90567ec74ffc309);
+        
+    
+        var popup_fc6b32ff50edaf5bfcc5525054bda903 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_85d36fc25ff9b389d75dda58880b3d49 = $(`<div id="html_85d36fc25ff9b389d75dda58880b3d49" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VILLAHERMOSA (VSA)</b><br><i>2026 (Ene–Oct)</i><br>Carlos Rovirosa Pérez International Airport<br>Pasajeros: 16,554 | Vuelos: 168</div>`)[0];
+                popup_fc6b32ff50edaf5bfcc5525054bda903.setContent(html_85d36fc25ff9b389d75dda58880b3d49);
+            
+        
+
+        circle_marker_5e629b96687d82401e81af3f05134cd2.bindPopup(popup_fc6b32ff50edaf5bfcc5525054bda903)
+        ;
+
+        
+    
+    
+            var feature_group_5901cce2a5ba924f9889cdde8b6c4614 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_4c98af39c94733c7c1407099a7ea0637 = L.polyline(
+                [[22.292622, -97.867058], [21.040817, -86.87347]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.612340447886568}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_4c98af39c94733c7c1407099a7ea0637.bindTooltip(
+                `<div>
+                     CANCUN (CUN): 49,734 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_02e85b411e8c29397eadd5e7411d5ef5 = L.circleMarker(
+                [21.040817, -86.87347],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.183120597182091, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_026f5dbab75666be6e878550f0845e95 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1154f4aff857b8b9666f579d9cd74799 = $(`<div id="html_1154f4aff857b8b9666f579d9cd74799" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CANCUN (CUN)</b><br><i>2019 (Pre-pandemia)</i><br>Cancún International Airport<br>Pasajeros: 49,734 | Vuelos: 332</div>`)[0];
+                popup_026f5dbab75666be6e878550f0845e95.setContent(html_1154f4aff857b8b9666f579d9cd74799);
+            
+        
+
+        circle_marker_02e85b411e8c29397eadd5e7411d5ef5.bindPopup(popup_026f5dbab75666be6e878550f0845e95)
+        ;
+
+        
+    
+    
+            var poly_line_19bdd098d46d1e5948faa7f14a71f585 = L.polyline(
+                [[22.292622, -97.867058], [18.651516, -91.799355]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.120293273549299}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_19bdd098d46d1e5948faa7f14a71f585.bindTooltip(
+                `<div>
+                     CIUDAD DEL CARMEN (CME): 17,202 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f57bbe4e220f930a4b8195b74a6d2f28 = L.circleMarker(
+                [18.651516, -91.799355],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.527057698065732, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_84f98eeeeeeb6fdb11a33e64656f97ad = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f2b05c0eaa7cf10e51454f6a1172090f = $(`<div id="html_f2b05c0eaa7cf10e51454f6a1172090f" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CIUDAD DEL CARMEN (CME)</b><br><i>2019 (Pre-pandemia)</i><br>Ciudad del Carmen International Airport<br>Pasajeros: 17,202 | Vuelos: 555</div>`)[0];
+                popup_84f98eeeeeeb6fdb11a33e64656f97ad.setContent(html_f2b05c0eaa7cf10e51454f6a1172090f);
+            
+        
+
+        circle_marker_f57bbe4e220f930a4b8195b74a6d2f28.bindPopup(popup_84f98eeeeeeb6fdb11a33e64656f97ad)
+        ;
+
+        
+    
+    
+            var poly_line_200062c91da4e5407d0e0e0976b808b7 = L.polyline(
+                [[22.292622, -97.867058], [20.523342, -103.310108]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.299709678244559}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_200062c91da4e5407d0e0e0976b808b7.bindTooltip(
+                `<div>
+                     GUADALAJARA (GDL): 25,334 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e9e8f1576c4bdbedb4265b513d99144c = L.circleMarker(
+                [20.523342, -103.310108],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.766279570992744, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_06a6c208cefc69f6af9b1b625ce092f1 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e2906578f5304e2baac611bd68aa9ad8 = $(`<div id="html_e2906578f5304e2baac611bd68aa9ad8" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ GUADALAJARA (GDL)</b><br><i>2019 (Pre-pandemia)</i><br>Guadalajara International Airport<br>Pasajeros: 25,334 | Vuelos: 208</div>`)[0];
+                popup_06a6c208cefc69f6af9b1b625ce092f1.setContent(html_e2906578f5304e2baac611bd68aa9ad8);
+            
+        
+
+        circle_marker_e9e8f1576c4bdbedb4265b513d99144c.bindPopup(popup_06a6c208cefc69f6af9b1b625ce092f1)
+        ;
+
+        
+    
+    
+            var poly_line_2a3a503925a172841c8d19b44d700ae0 = L.polyline(
+                [[22.292622, -97.867058], [29.9844, -95.3414]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.355844637304136}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_2a3a503925a172841c8d19b44d700ae0.bindTooltip(
+                `<div>
+                     HOUSTON (IAH): 28,596 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_63ed26e6a0be855099504689d60ab5d4 = L.circleMarker(
+                [29.9844, -95.3414],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.84112618307218, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_258dde9a243080fbb543d949f18bdc92 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b221f5b2f35f8b418d0b09051bcd0ef7 = $(`<div id="html_b221f5b2f35f8b418d0b09051bcd0ef7" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HOUSTON (IAH)</b><br><i>2019 (Pre-pandemia)</i><br>George Bush Intercontinental Airport<br>Pasajeros: 28,596 | Vuelos: 724</div>`)[0];
+                popup_258dde9a243080fbb543d949f18bdc92.setContent(html_b221f5b2f35f8b418d0b09051bcd0ef7);
+            
+        
+
+        circle_marker_63ed26e6a0be855099504689d60ab5d4.bindPopup(popup_258dde9a243080fbb543d949f18bdc92)
+        ;
+
+        
+    
+    
+            var poly_line_a3518d690006dac098d37c6d3a61acd5 = L.polyline(
+                [[22.292622, -97.867058], [22.9892, -82.4091]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.520280228967103}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_a3518d690006dac098d37c6d3a61acd5.bindTooltip(
+                `<div>
+                     LA HABANA (HAV): 62 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_83c8d8a5d57b5b2b9f7e093b84f200f2 = L.circleMarker(
+                [22.9892, -82.4091],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.060373638622805, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_b88cbdc192b3c9225dbe08d86d5ef58e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2610a1fe18aeef2cfab544272b75927d = $(`<div id="html_2610a1fe18aeef2cfab544272b75927d" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ LA HABANA (HAV)</b><br><i>2019 (Pre-pandemia)</i><br>José Martí Intl Airport<br>Pasajeros: 62 | Vuelos: 1</div>`)[0];
+                popup_b88cbdc192b3c9225dbe08d86d5ef58e.setContent(html_2610a1fe18aeef2cfab544272b75927d);
+            
+        
+
+        circle_marker_83c8d8a5d57b5b2b9f7e093b84f200f2.bindPopup(popup_b88cbdc192b3c9225dbe08d86d5ef58e)
+        ;
+
+        
+    
+    
+            var poly_line_3848b8bab52f35552e45b8499b7fdc53 = L.polyline(
+                [[22.292622, -97.867058], [19.435822, -99.07033]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.6}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_3848b8bab52f35552e45b8499b7fdc53.bindTooltip(
+                `<div>
+                     MEXICO (MEX): 418,907 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f6eef8fc61b08fba3d4646771d91129 = L.circleMarker(
+                [19.435822, -99.07033],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_68a64de33ae9837e1825fb61710d8f1c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_ad81f5f9d37a287bb5683c2e450e87bd = $(`<div id="html_ad81f5f9d37a287bb5683c2e450e87bd" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MEXICO (MEX)</b><br><i>2019 (Pre-pandemia)</i><br>Mexico City Benito Juárez International Airport<br>Pasajeros: 418,907 | Vuelos: 4,773</div>`)[0];
+                popup_68a64de33ae9837e1825fb61710d8f1c.setContent(html_ad81f5f9d37a287bb5683c2e450e87bd);
+            
+        
+
+        circle_marker_3f6eef8fc61b08fba3d4646771d91129.bindPopup(popup_68a64de33ae9837e1825fb61710d8f1c)
+        ;
+
+        
+    
+    
+            var poly_line_5ce5af38121338f3e110be775bd231a1 = L.polyline(
+                [[22.292622, -97.867058], [25.778521, -100.106989]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.053963720866538}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_5ce5af38121338f3e110be775bd231a1.bindTooltip(
+                `<div>
+                     MONTERREY (MTY): 128,964 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82174ea4f45c99d3f7ab444baaaf8e8b = L.circleMarker(
+                [25.778521, -100.106989],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.771951627822052, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_764a4ade63a9d2e4719cb62748c9b2be = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_90bc8df41c5a81bff2c81417f739d8c1 = $(`<div id="html_90bc8df41c5a81bff2c81417f739d8c1" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MONTERREY (MTY)</b><br><i>2019 (Pre-pandemia)</i><br>Monterrey International Airport<br>Pasajeros: 128,964 | Vuelos: 1,402</div>`)[0];
+                popup_764a4ade63a9d2e4719cb62748c9b2be.setContent(html_90bc8df41c5a81bff2c81417f739d8c1);
+            
+        
+
+        circle_marker_82174ea4f45c99d3f7ab444baaaf8e8b.bindPopup(popup_764a4ade63a9d2e4719cb62748c9b2be)
+        ;
+
+        
+    
+    
+            var poly_line_7cd17343e264dfd91cd7daa4e560680c = L.polyline(
+                [[22.292622, -97.867058], [20.618779, -100.186449]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.545639379340466}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_7cd17343e264dfd91cd7daa4e560680c.bindTooltip(
+                `<div>
+                     QUERETARO (QRO): 4,978 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8869b0ee141bc63bf9cfa8914754e63d = L.circleMarker(
+                [20.618779, -100.186449],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.760852505787287, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_85061206f4be373877c115c55418f210 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_556573e5f6b5c0b4a29fb148a59bb489 = $(`<div id="html_556573e5f6b5c0b4a29fb148a59bb489" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ QUERETARO (QRO)</b><br><i>2019 (Pre-pandemia)</i><br>Querétaro Intercontinental Airport<br>Pasajeros: 4,978 | Vuelos: 254</div>`)[0];
+                popup_85061206f4be373877c115c55418f210.setContent(html_556573e5f6b5c0b4a29fb148a59bb489);
+            
+        
+
+        circle_marker_8869b0ee141bc63bf9cfa8914754e63d.bindPopup(popup_85061206f4be373877c115c55418f210)
+        ;
+
+        
+    
+    
+            var poly_line_e23a07ebd28fe57f057751892f88c426 = L.polyline(
+                [[22.292622, -97.867058], [25.562265, -103.404608]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.2478500074075196}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_e23a07ebd28fe57f057751892f88c426.bindTooltip(
+                `<div>
+                     TORREON (TRC): 34 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca1e047bc5d1c367ff679520f740454d = L.circleMarker(
+                [25.562265, -103.404608],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.697133343210026, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_4d29cf4312d59ea63e0bbf0ecee1871e = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_586069070a96190f12dcd9dd4e7cb920 = $(`<div id="html_586069070a96190f12dcd9dd4e7cb920" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TORREON (TRC)</b><br><i>2019 (Pre-pandemia)</i><br>Francisco Sarabia Tinoco International Airport<br>Pasajeros: 34 | Vuelos: 1</div>`)[0];
+                popup_4d29cf4312d59ea63e0bbf0ecee1871e.setContent(html_586069070a96190f12dcd9dd4e7cb920);
+            
+        
+
+        circle_marker_ca1e047bc5d1c367ff679520f740454d.bindPopup(popup_4d29cf4312d59ea63e0bbf0ecee1871e)
+        ;
+
+        
+    
+    
+            var poly_line_9480ff3327981c740df5fb5556cb902d = L.polyline(
+                [[22.292622, -97.867058], [19.139589, -96.188602]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.102217435362137}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_9480ff3327981c740df5fb5556cb902d.bindTooltip(
+                `<div>
+                     VERACRUZ (VER): 16,544 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a40edb85ff0fabbaf98d17c0d215285c = L.circleMarker(
+                [19.139589, -96.188602],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.502956580482849, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_7027ec890da2264bf7d7452992edd765 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f50a31998125d8b91ff763ea956ba919 = $(`<div id="html_f50a31998125d8b91ff763ea956ba919" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VERACRUZ (VER)</b><br><i>2019 (Pre-pandemia)</i><br>General Heriberto Jara International Airport<br>Pasajeros: 16,544 | Vuelos: 701</div>`)[0];
+                popup_7027ec890da2264bf7d7452992edd765.setContent(html_f50a31998125d8b91ff763ea956ba919);
+            
+        
+
+        circle_marker_a40edb85ff0fabbaf98d17c0d215285c.bindPopup(popup_7027ec890da2264bf7d7452992edd765)
+        ;
+
+        
+    
+    
+            var poly_line_19d2ff9ce3ffb9d21b75a1751a7b6a38 = L.polyline(
+                [[22.292622, -97.867058], [17.994283, -92.818199]],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#805ad5", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.506264926380846}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+            poly_line_19d2ff9ce3ffb9d21b75a1751a7b6a38.bindTooltip(
+                `<div>
+                     VILLAHERMOSA (VSA): 39,560 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1c663171f7ec8a90b6cc576231f4babe = L.circleMarker(
+                [17.994283, -92.818199],
+                {"bubblingMouseEvents": true, "color": "#805ad5", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#805ad5", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.041686568507794, "stroke": true, "weight": 3}
+            ).addTo(feature_group_5901cce2a5ba924f9889cdde8b6c4614);
+        
+    
+        var popup_7fd740fe037d836a1e755dfc121de873 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b0854b6124b686892c01d570ad25c9da = $(`<div id="html_b0854b6124b686892c01d570ad25c9da" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VILLAHERMOSA (VSA)</b><br><i>2019 (Pre-pandemia)</i><br>Carlos Rovirosa Pérez International Airport<br>Pasajeros: 39,560 | Vuelos: 296</div>`)[0];
+                popup_7fd740fe037d836a1e755dfc121de873.setContent(html_b0854b6124b686892c01d570ad25c9da);
+            
+        
+
+        circle_marker_1c663171f7ec8a90b6cc576231f4babe.bindPopup(popup_7fd740fe037d836a1e755dfc121de873)
+        ;
+
+        
+    
+    
+            var feature_group_225cdf864fb6abc50981747a92a2e5d4 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_548fe69850b1cf58427a4b4040fef743 = L.polyline(
+                [[22.292622, -97.867058], [21.699589, -102.318372]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_548fe69850b1cf58427a4b4040fef743.bindTooltip(
+                `<div>
+                     AGUASCALIENTES (AGU): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d87cd13f12b154e89ec9e81c81938fd0 = L.circleMarker(
+                [21.699589, -102.318372],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_e3d4d0e75c2d81692b92dc8cdbd01aa3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_87ccbadbe1dc7856d3879df5eaa49651 = $(`<div id="html_87ccbadbe1dc7856d3879df5eaa49651" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ AGUASCALIENTES (AGU)</b><br><i>2020 (Pandemia)</i><br>Aguascalientes International Airport<br>Pasajeros: 0 | Vuelos: 1</div>`)[0];
+                popup_e3d4d0e75c2d81692b92dc8cdbd01aa3.setContent(html_87ccbadbe1dc7856d3879df5eaa49651);
+            
+        
+
+        circle_marker_d87cd13f12b154e89ec9e81c81938fd0.bindPopup(popup_e3d4d0e75c2d81692b92dc8cdbd01aa3)
+        ;
+
+        
+    
+    
+            var poly_line_6a58f2ae9cf8a42578eff8747782f6d0 = L.polyline(
+                [[22.292622, -97.867058], [21.040817, -86.87347]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.657229699692676}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_6a58f2ae9cf8a42578eff8747782f6d0.bindTooltip(
+                `<div>
+                     CANCUN (CUN): 23,347 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7e93f5ba8e694316d67653db4124f8ab = L.circleMarker(
+                [21.040817, -86.87347],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.242972932923568, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_daaafe51e61e3c9b087e14dd23ec0731 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a3d74e0b8b12283221eebdf95e3ed46f = $(`<div id="html_a3d74e0b8b12283221eebdf95e3ed46f" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CANCUN (CUN)</b><br><i>2020 (Pandemia)</i><br>Cancún International Airport<br>Pasajeros: 23,347 | Vuelos: 168</div>`)[0];
+                popup_daaafe51e61e3c9b087e14dd23ec0731.setContent(html_a3d74e0b8b12283221eebdf95e3ed46f);
+            
+        
+
+        circle_marker_7e93f5ba8e694316d67653db4124f8ab.bindPopup(popup_daaafe51e61e3c9b087e14dd23ec0731)
+        ;
+
+        
+    
+    
+            var poly_line_3687bce7e3bfd24d7c75e67b6f4a9bba = L.polyline(
+                [[22.292622, -97.867058], [18.651516, -91.799355]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.376848219300056}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_3687bce7e3bfd24d7c75e67b6f4a9bba.bindTooltip(
+                `<div>
+                     CIUDAD DEL CARMEN (CME): 13,367 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_882ee14934827a3b3fdde1f71794b1f1 = L.circleMarker(
+                [18.651516, -91.799355],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.869130959066743, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_45a9586f6a9fa8001b8c26c67cd69851 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a0d8ff6173b5471fe962583ff7051643 = $(`<div id="html_a0d8ff6173b5471fe962583ff7051643" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ CIUDAD DEL CARMEN (CME)</b><br><i>2020 (Pandemia)</i><br>Ciudad del Carmen International Airport<br>Pasajeros: 13,367 | Vuelos: 547</div>`)[0];
+                popup_45a9586f6a9fa8001b8c26c67cd69851.setContent(html_a0d8ff6173b5471fe962583ff7051643);
+            
+        
+
+        circle_marker_882ee14934827a3b3fdde1f71794b1f1.bindPopup(popup_45a9586f6a9fa8001b8c26c67cd69851)
+        ;
+
+        
+    
+    
+            var poly_line_7909602af9e5c890b4a56d12549cb48d = L.polyline(
+                [[22.292622, -97.867058], [20.523342, -103.310108]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.922013952247891}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_7909602af9e5c890b4a56d12549cb48d.bindTooltip(
+                `<div>
+                     GUADALAJARA (GDL): 5,409 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2df2241bc200227f0ebbc8dd8643cfd3 = L.circleMarker(
+                [20.523342, -103.310108],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.262685269663855, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_fa55305edca86c317498f3f4f9169c58 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d105741e3272aa822606e0b75442b8e2 = $(`<div id="html_d105741e3272aa822606e0b75442b8e2" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ GUADALAJARA (GDL)</b><br><i>2020 (Pandemia)</i><br>Guadalajara International Airport<br>Pasajeros: 5,409 | Vuelos: 48</div>`)[0];
+                popup_fa55305edca86c317498f3f4f9169c58.setContent(html_d105741e3272aa822606e0b75442b8e2);
+            
+        
+
+        circle_marker_2df2241bc200227f0ebbc8dd8643cfd3.bindPopup(popup_fa55305edca86c317498f3f4f9169c58)
+        ;
+
+        
+    
+    
+            var poly_line_5dccb4d0aa51a99a1bcaa353a13530ba = L.polyline(
+                [[22.292622, -97.867058], [29.092811, -111.053015]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_5dccb4d0aa51a99a1bcaa353a13530ba.bindTooltip(
+                `<div>
+                     HERMOSILLO (HMO): 0 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6552a99fb74dc366bd2973933f98d354 = L.circleMarker(
+                [29.092811, -111.053015],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_995b502bf9b3e956e2b5b176e7b40cf7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_fbc3e650722a7964ffd27014759cc2cb = $(`<div id="html_fbc3e650722a7964ffd27014759cc2cb" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HERMOSILLO (HMO)</b><br><i>2020 (Pandemia)</i><br>General Ignacio L. Pesqueira International Airport<br>Pasajeros: 0 | Vuelos: 2</div>`)[0];
+                popup_995b502bf9b3e956e2b5b176e7b40cf7.setContent(html_fbc3e650722a7964ffd27014759cc2cb);
+            
+        
+
+        circle_marker_6552a99fb74dc366bd2973933f98d354.bindPopup(popup_995b502bf9b3e956e2b5b176e7b40cf7)
+        ;
+
+        
+    
+    
+            var poly_line_4add13ba8b0066d3c9b6bbd52e2587ac = L.polyline(
+                [[22.292622, -97.867058], [29.9844, -95.3414]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.18381063528504}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_4add13ba8b0066d3c9b6bbd52e2587ac.bindTooltip(
+                `<div>
+                     HOUSTON (IAH): 9,105 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4161c8be6b6ddf6c33ee87c46ed29d83 = L.circleMarker(
+                [29.9844, -95.3414],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.611747513713388, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_0e58e527986480ae1021df04c4d28ea0 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_9bc4077255aadac566703ca3bcb0cfc1 = $(`<div id="html_9bc4077255aadac566703ca3bcb0cfc1" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ HOUSTON (IAH)</b><br><i>2020 (Pandemia)</i><br>George Bush Intercontinental Airport<br>Pasajeros: 9,105 | Vuelos: 272</div>`)[0];
+                popup_0e58e527986480ae1021df04c4d28ea0.setContent(html_9bc4077255aadac566703ca3bcb0cfc1);
+            
+        
+
+        circle_marker_4161c8be6b6ddf6c33ee87c46ed29d83.bindPopup(popup_0e58e527986480ae1021df04c4d28ea0)
+        ;
+
+        
+    
+    
+            var poly_line_debbc437a1bb545e836e552d1a66171c = L.polyline(
+                [[22.292622, -97.867058], [20.930485, -89.645462]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 2.8896395150837284}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_debbc437a1bb545e836e552d1a66171c.bindTooltip(
+                `<div>
+                     MERIDA (MID): 12 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c39332275281ffd0fd072c5e479648e8 = L.circleMarker(
+                [20.930485, -89.645462],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.219519353444971, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_61347a9847ccabb6652e181c5d28dab5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5c54bc1d3f0ada876ac2b3bb2cd01b63 = $(`<div id="html_5c54bc1d3f0ada876ac2b3bb2cd01b63" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MERIDA (MID)</b><br><i>2020 (Pandemia)</i><br>Manuel Crescencio Rejón International Airport<br>Pasajeros: 12 | Vuelos: 2</div>`)[0];
+                popup_61347a9847ccabb6652e181c5d28dab5.setContent(html_5c54bc1d3f0ada876ac2b3bb2cd01b63);
+            
+        
+
+        circle_marker_c39332275281ffd0fd072c5e479648e8.bindPopup(popup_61347a9847ccabb6652e181c5d28dab5)
+        ;
+
+        
+    
+    
+            var poly_line_ee2f6ee92f8ac2d3e728d1e7042ad74a = L.polyline(
+                [[22.292622, -97.867058], [19.435822, -99.07033]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 7.6}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_ee2f6ee92f8ac2d3e728d1e7042ad74a.bindTooltip(
+                `<div>
+                     MEXICO (MEX): 152,257 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5875bd607c29d3f0e20810aed69c6cc4 = L.circleMarker(
+                [19.435822, -99.07033],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_4e221c6b957971463f3f83f85abcf1a2 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_428593ec56ff5d3cfed77943d0f4af1d = $(`<div id="html_428593ec56ff5d3cfed77943d0f4af1d" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MEXICO (MEX)</b><br><i>2020 (Pandemia)</i><br>Mexico City Benito Juárez International Airport<br>Pasajeros: 152,257 | Vuelos: 2,109</div>`)[0];
+                popup_4e221c6b957971463f3f83f85abcf1a2.setContent(html_428593ec56ff5d3cfed77943d0f4af1d);
+            
+        
+
+        circle_marker_5875bd607c29d3f0e20810aed69c6cc4.bindPopup(popup_4e221c6b957971463f3f83f85abcf1a2)
+        ;
+
+        
+    
+    
+            var poly_line_ea06b8f765b2a2842ca79cad7593e046 = L.polyline(
+                [[22.292622, -97.867058], [25.778521, -100.106989]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.9784262353093105}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_ea06b8f765b2a2842ca79cad7593e046.bindTooltip(
+                `<div>
+                     MONTERREY (MTY): 44,226 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_98d68e9b593a87baa111c24d95f71de8 = L.circleMarker(
+                [25.778521, -100.106989],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.671234980412414, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_77cb09794d4b759c6f68e19af37cc048 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_29cb54a6059d7c7cbd62f28bcff3cbe2 = $(`<div id="html_29cb54a6059d7c7cbd62f28bcff3cbe2" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ MONTERREY (MTY)</b><br><i>2020 (Pandemia)</i><br>Monterrey International Airport<br>Pasajeros: 44,226 | Vuelos: 648</div>`)[0];
+                popup_77cb09794d4b759c6f68e19af37cc048.setContent(html_29cb54a6059d7c7cbd62f28bcff3cbe2);
+            
+        
+
+        circle_marker_98d68e9b593a87baa111c24d95f71de8.bindPopup(popup_77cb09794d4b759c6f68e19af37cc048)
+        ;
+
+        
+    
+    
+            var poly_line_97e1dd2bd56d7c4c27b1761068b8de3e = L.polyline(
+                [[22.292622, -97.867058], [20.618779, -100.186449]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.3972147890538675}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_97e1dd2bd56d7c4c27b1761068b8de3e.bindTooltip(
+                `<div>
+                     QUERETARO (QRO): 1,904 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0a20aed432988d7744a4438346e02f5 = L.circleMarker(
+                [20.618779, -100.186449],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.562953052071823, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_193e5a9ea7084a923ee46aeb86bf5add = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_629ae8528be478bc2482ec192276c0b4 = $(`<div id="html_629ae8528be478bc2482ec192276c0b4" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ QUERETARO (QRO)</b><br><i>2020 (Pandemia)</i><br>Querétaro Intercontinental Airport<br>Pasajeros: 1,904 | Vuelos: 132</div>`)[0];
+                popup_193e5a9ea7084a923ee46aeb86bf5add.setContent(html_629ae8528be478bc2482ec192276c0b4);
+            
+        
+
+        circle_marker_b0a20aed432988d7744a4438346e02f5.bindPopup(popup_193e5a9ea7084a923ee46aeb86bf5add)
+        ;
+
+        
+    
+    
+            var poly_line_febf263a2b1421dfda35fc4b8c231743 = L.polyline(
+                [[22.292622, -97.867058], [15.4526, -87.9236]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 4.981302285745368}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_febf263a2b1421dfda35fc4b8c231743.bindTooltip(
+                `<div>
+                     SAN PEDRO SULA (SAP): 832 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_65219df7213555d35d77e121bf905634 = L.circleMarker(
+                [15.4526, -87.9236],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.00840304766049, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_484cf43d5c021ff93c6e8dbdb9d96fc3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d0645a0de4b9592cf2162d9f58e79475 = $(`<div id="html_d0645a0de4b9592cf2162d9f58e79475" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ SAN PEDRO SULA (SAP)</b><br><i>2020 (Pandemia)</i><br>Ramón Villeda Morales Intl<br>Pasajeros: 832 | Vuelos: 7</div>`)[0];
+                popup_484cf43d5c021ff93c6e8dbdb9d96fc3.setContent(html_d0645a0de4b9592cf2162d9f58e79475);
+            
+        
+
+        circle_marker_65219df7213555d35d77e121bf905634.bindPopup(popup_484cf43d5c021ff93c6e8dbdb9d96fc3)
+        ;
+
+        
+    
+    
+            var poly_line_a5ae58b9237fd0cc3f38958329f77296 = L.polyline(
+                [[22.292622, -97.867058], [19.3369, -99.56583]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 3.5026654348065036}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_a5ae58b9237fd0cc3f38958329f77296.bindTooltip(
+                `<div>
+                     TOLUCA (TLC): 43 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5da434a2c43f60ba107d45ee527d84ac = L.circleMarker(
+                [19.3369, -99.56583],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.036887246408671, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_af23de5f0efd5b21aa3e8f083a43a6a7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_cb6845395999fd913fbca78a5a955f29 = $(`<div id="html_cb6845395999fd913fbca78a5a955f29" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ TOLUCA (TLC)</b><br><i>2020 (Pandemia)</i><br>Adolfo López Mateos International Airport<br>Pasajeros: 43 | Vuelos: 2</div>`)[0];
+                popup_af23de5f0efd5b21aa3e8f083a43a6a7.setContent(html_cb6845395999fd913fbca78a5a955f29);
+            
+        
+
+        circle_marker_5da434a2c43f60ba107d45ee527d84ac.bindPopup(popup_af23de5f0efd5b21aa3e8f083a43a6a7)
+        ;
+
+        
+    
+    
+            var poly_line_5654e8b1af4e7be8d325bdc72cf053a5 = L.polyline(
+                [[22.292622, -97.867058], [19.139589, -96.188602]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 5.694944672752921}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_5654e8b1af4e7be8d325bdc72cf053a5.bindTooltip(
+                `<div>
+                     VERACRUZ (VER): 3,443 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_08b94570241db62923eab15054b03a41 = L.circleMarker(
+                [19.139589, -96.188602],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.95992623033723, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_6739e25cb004fc502325971c942e500c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_4ad7e8d5b6d5379fb482c445c56a8414 = $(`<div id="html_4ad7e8d5b6d5379fb482c445c56a8414" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VERACRUZ (VER)</b><br><i>2020 (Pandemia)</i><br>General Heriberto Jara International Airport<br>Pasajeros: 3,443 | Vuelos: 168</div>`)[0];
+                popup_6739e25cb004fc502325971c942e500c.setContent(html_4ad7e8d5b6d5379fb482c445c56a8414);
+            
+        
+
+        circle_marker_08b94570241db62923eab15054b03a41.bindPopup(popup_6739e25cb004fc502325971c942e500c)
+        ;
+
+        
+    
+    
+            var poly_line_a609e342991738b1220055eafe456272 = L.polyline(
+                [[22.292622, -97.867058], [17.994283, -92.818199]],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#e53e3e", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.78, "smoothFactor": 1.0, "stroke": true, "weight": 6.242626086345002}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+            poly_line_a609e342991738b1220055eafe456272.bindTooltip(
+                `<div>
+                     VILLAHERMOSA (VSA): 10,235 pax
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6d620fcf1f1e26bb0f7aa3ccf8db7986 = L.circleMarker(
+                [17.994283, -92.818199],
+                {"bubblingMouseEvents": true, "color": "#e53e3e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e53e3e", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.690168115126667, "stroke": true, "weight": 3}
+            ).addTo(feature_group_225cdf864fb6abc50981747a92a2e5d4);
+        
+    
+        var popup_d20b4a3bbf88fd779bda7d67329d4fbf = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_0c6d09a7e260c84528e5be3c7c7cdc38 = $(`<div id="html_0c6d09a7e260c84528e5be3c7c7cdc38" style="width: 100.0%; height: 100.0%;"><b>TAM ↔ VILLAHERMOSA (VSA)</b><br><i>2020 (Pandemia)</i><br>Carlos Rovirosa Pérez International Airport<br>Pasajeros: 10,235 | Vuelos: 78</div>`)[0];
+                popup_d20b4a3bbf88fd779bda7d67329d4fbf.setContent(html_0c6d09a7e260c84528e5be3c7c7cdc38);
+            
+        
+
+        circle_marker_6d620fcf1f1e26bb0f7aa3ccf8db7986.bindPopup(popup_d20b4a3bbf88fd779bda7d67329d4fbf)
+        ;
+
+        
+    
+    
+            var marker_900e37824f88b077036a826ae8b8a103 = L.marker(
+                [22.292622, -97.867058],
+                {
+}
+            ).addTo(map_21f6ecc5def0749a2e4461538206ba84);
+        
+    
+            var icon_bbde2ba1cf8104336042167ec0cb088a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_900e37824f88b077036a826ae8b8a103.bindTooltip(
+                `<div>
+                     Aeropuerto de Tampico (TAM / MMTM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_900e37824f88b077036a826ae8b8a103.setIcon(icon_bbde2ba1cf8104336042167ec0cb088a);
+            
+    
+            var tile_layer_e80847b1e890414183fcf53e7411cbc9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_ead86e294bccb495535beb637229de90 = new L.Control.MiniMap(
+                tile_layer_e80847b1e890414183fcf53e7411cbc9,
+                {
+  "position": "bottomleft",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_21f6ecc5def0749a2e4461538206ba84.addControl(mini_map_ead86e294bccb495535beb637229de90);
+        
+    
+            var layer_control_252e8fabcf7772c2c3e29fb59ee2510a_layers = {
+                base_layers : {
+                    "Sat\u00e9lite Esri" : tile_layer_6f57d33fbdd3b3159a8bcdffce4f8643,
+                    "Gris Claro Esri" : tile_layer_61599ba516a8a7b46c23881f47648d53,
+                    "Mapa Calles Esri" : tile_layer_b7349e085de9a5a565ca95d586afae0d,
+                },
+                overlays :  {
+                    "Acumulado 2018\u20132026" : feature_group_1879e390a754ebcedc348f052d689fc4,
+                    "2026 (Ene\u2013Oct)" : feature_group_7df34c067f5d39b5e90567ec74ffc309,
+                    "2019 (Pre-pandemia)" : feature_group_5901cce2a5ba924f9889cdde8b6c4614,
+                    "2020 (Pandemia)" : feature_group_225cdf864fb6abc50981747a92a2e5d4,
+                },
+            };
+            let layer_control_252e8fabcf7772c2c3e29fb59ee2510a = L.control.layers(
+                layer_control_252e8fabcf7772c2c3e29fb59ee2510a_layers.base_layers,
+                layer_control_252e8fabcf7772c2c3e29fb59ee2510a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_21f6ecc5def0749a2e4461538206ba84);
+
+        
+</script>
+</html>

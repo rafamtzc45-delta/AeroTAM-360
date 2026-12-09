@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d0f79f39d02d8c94e48059d5aa8a0ab7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d0f79f39d02d8c94e48059d5aa8a0ab7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d0f79f39d02d8c94e48059d5aa8a0ab7 = L.map(
+                "map_d0f79f39d02d8c94e48059d5aa8a0ab7",
+                {
+                    center: [22.292622, -97.867058],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+
+            
+
+        
+    
+            var tile_layer_4c728b606011e9747fb435dc2915ca5f = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4c728b606011e9747fb435dc2915ca5f.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var tile_layer_b6d16c56ccef2f2feb6a108298e76d5a = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b6d16c56ccef2f2feb6a108298e76d5a.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var tile_layer_126c7268bdcb3e7273f62ac289bf9d82 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_126c7268bdcb3e7273f62ac289bf9d82.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var feature_group_abdfcb797d1a9a9c881b4785ba483fb0 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_63f77403b1f791685e726a1d26c7bb84 = L.circle(
+                [22.292622, -97.867058],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": "6, 6", "dashOffset": null, "fill": false, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 277800, "stroke": true, "weight": 1.6}
+            ).addTo(feature_group_abdfcb797d1a9a9c881b4785ba483fb0);
+        
+    
+            var marker_8f65c7005bc678ca6fd78e2f2acda76d = L.marker(
+                [22.292622, -97.867058],
+                {
+}
+            ).addTo(feature_group_abdfcb797d1a9a9c881b4785ba483fb0);
+        
+    
+            var icon_6a1a9bf935af930c266ffa5aa11483e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "tower-broadcast",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_8f65c7005bc678ca6fd78e2f2acda76d.bindTooltip(
+                `<div>
+                     Tampico (MMTM / TAM)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f65c7005bc678ca6fd78e2f2acda76d.setIcon(icon_6a1a9bf935af930c266ffa5aa11483e5);
+            
+    
+            feature_group_abdfcb797d1a9a9c881b4785ba483fb0.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var feature_group_3f0e71f9e3de6e556339b40ebd41de51 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_f8877a2b133610892941da447db81e24 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_7c7b0a7144756bb6b130e90495067209 = L.marker(
+                [22.410599, -100.127747],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_241f972205ef9238170058fff7c52af6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7c7b0a7144756bb6b130e90495067209.bindTooltip(
+                `<div>
+                     VIV4044 (A320) — 38000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7c7b0a7144756bb6b130e90495067209.setIcon(icon_241f972205ef9238170058fff7c52af6);
+            
+    
+            var marker_1b83eb041c3e9ceefb5fb0f914afef49 = L.marker(
+                [23.413867, -100.043742],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_13f15eb712128ba6fa5cae6400beeae9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_1b83eb041c3e9ceefb5fb0f914afef49.bindTooltip(
+                `<div>
+                     VTM392 (CRJ2) — 31000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1b83eb041c3e9ceefb5fb0f914afef49.setIcon(icon_13f15eb712128ba6fa5cae6400beeae9);
+            
+    
+            var marker_9d348e65c09f122948cef144243bf535 = L.marker(
+                [21.51416, -99.813238],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_a249753a013f30ba96709615cd75fa99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_9d348e65c09f122948cef144243bf535.bindTooltip(
+                `<div>
+                     VIV1359 (A320) — 38000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9d348e65c09f122948cef144243bf535.setIcon(icon_a249753a013f30ba96709615cd75fa99);
+            
+    
+            var marker_ae42311457b5e98d4b29b6a639b66acc = L.marker(
+                [22.074509, -99.726646],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_007a6697eec7ca93651b298e2484c34e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_ae42311457b5e98d4b29b6a639b66acc.bindTooltip(
+                `<div>
+                     VOI5554 (A20N) — 32400 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae42311457b5e98d4b29b6a639b66acc.setIcon(icon_007a6697eec7ca93651b298e2484c34e);
+            
+    
+            var marker_408b5c34f1db8c1bf71cee7a063b8f29 = L.marker(
+                [23.788612, -98.794193],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_f364d4dbdd3aedc8a4cc58a494512ba0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_408b5c34f1db8c1bf71cee7a063b8f29.bindTooltip(
+                `<div>
+                     UAL1214 (B737) — 38000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_408b5c34f1db8c1bf71cee7a063b8f29.setIcon(icon_f364d4dbdd3aedc8a4cc58a494512ba0);
+            
+    
+            var marker_4824ef8d0fd0796cb0c3b58ed41ad60e = L.marker(
+                [20.632417, -98.779824],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_225204d5517b596b538d36712fe708eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_4824ef8d0fd0796cb0c3b58ed41ad60e.bindTooltip(
+                `<div>
+                     AFR175 (A359) — 26825 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4824ef8d0fd0796cb0c3b58ed41ad60e.setIcon(icon_225204d5517b596b538d36712fe708eb);
+            
+    
+            var marker_dc016cff56128e14e08aa8830822f6a6 = L.marker(
+                [21.108124, -98.520547],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_d51726e20fc2c79e19d85009d8b08607 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_dc016cff56128e14e08aa8830822f6a6.bindTooltip(
+                `<div>
+                     AMX007 (B789) — 33600 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc016cff56128e14e08aa8830822f6a6.setIcon(icon_d51726e20fc2c79e19d85009d8b08607);
+            
+    
+            var marker_7fcef8e24e7fbde90e686d634ff56006 = L.marker(
+                [21.039093, -97.992404],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_4d8e6260a8b61784f714fa787378bdac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_7fcef8e24e7fbde90e686d634ff56006.bindTooltip(
+                `<div>
+                     UAL429 (A319) — 36000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7fcef8e24e7fbde90e686d634ff56006.setIcon(icon_4d8e6260a8b61784f714fa787378bdac);
+            
+    
+            var marker_23d5b5a144cecf3beeaffce30d6f1368 = L.marker(
+                [20.95116, -97.850131],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_94e6b0080077406df0b2d1e53c255def = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_23d5b5a144cecf3beeaffce30d6f1368.bindTooltip(
+                `<div>
+                     VTM6657 (B734) — 31975 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_23d5b5a144cecf3beeaffce30d6f1368.setIcon(icon_94e6b0080077406df0b2d1e53c255def);
+            
+    
+            var marker_424064e0404b4d70d6c88c1c11e138a3 = L.marker(
+                [24.037216, -97.70045],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_861ac45c6e7058e1b722f02d8b75b7e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_424064e0404b4d70d6c88c1c11e138a3.bindTooltip(
+                `<div>
+                     AAL2417 (B738) — 36000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_424064e0404b4d70d6c88c1c11e138a3.setIcon(icon_861ac45c6e7058e1b722f02d8b75b7e4);
+            
+    
+            var marker_31876f40a66376e7622c075adf16453a = L.marker(
+                [21.524872, -96.949751],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_30ef9580d928514cc551d5ac5747759e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_31876f40a66376e7622c075adf16453a.bindTooltip(
+                `<div>
+                     nan (A320) — 35000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_31876f40a66376e7622c075adf16453a.setIcon(icon_30ef9580d928514cc551d5ac5747759e);
+            
+    
+            var marker_5275fbe6b9683f7c30cc164583e0d5b9 = L.marker(
+                [21.804789, -96.158752],
+                {
+}
+            ).addTo(marker_cluster_f8877a2b133610892941da447db81e24);
+        
+    
+            var icon_b6f3f4e7606c312062c080b9723741c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "plane",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_5275fbe6b9683f7c30cc164583e0d5b9.bindTooltip(
+                `<div>
+                     VTM2202 (B734) — 30000 ft
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5275fbe6b9683f7c30cc164583e0d5b9.setIcon(icon_b6f3f4e7606c312062c080b9723741c1);
+            
+    
+            marker_cluster_f8877a2b133610892941da447db81e24.addTo(feature_group_3f0e71f9e3de6e556339b40ebd41de51);
+        
+    
+            feature_group_3f0e71f9e3de6e556339b40ebd41de51.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var heat_map_91dfedcafd65473348a677122cb5c429 = L.heatLayer(
+                [[22.292622, -97.867058, 1.0], [19.435822, -99.07033, 1.0], [21.721262000000003, -98.1077124, 0.45], [21.149902, -98.3483668, 0.45], [20.578542000000002, -98.5890212, 0.45], [20.007182, -98.8296756, 0.45], [25.778521, -100.106989, 0.9423], [22.989801800000002, -98.3150442, 0.424], [23.686981600000003, -98.7630304, 0.424], [24.3841614, -99.2110166, 0.424], [25.0813412, -99.6590028, 0.424], [21.040817, -86.87347, 0.8967], [22.042261, -95.6683404, 0.4035], [21.791900000000002, -93.4696228, 0.4035], [21.541539, -91.2709052, 0.4035], [21.291178000000002, -89.07218759999999, 0.4035], [29.9844, -95.3414, 0.8845], [23.8309776, -97.3619264, 0.398], [25.3693332, -96.8567948, 0.398], [26.907688800000003, -96.35166319999999, 0.398], [28.4460444, -95.84653159999999, 0.398], [19.743824, -99.01507, 0.8508], [21.782862400000003, -98.0966604, 0.3828], [21.2731028, -98.3262628, 0.3828], [20.7633432, -98.5558652, 0.3828], [20.2535836, -98.78546759999999, 0.3828], [17.994283, -92.818199, 0.827], [21.4329542, -96.8572862, 0.3721], [20.5732864, -95.84751440000001, 0.3721], [19.7136186, -94.8377426, 0.3721], [18.8539508, -93.8279708, 0.3721], [20.523342, -103.310108, 0.8264], [21.938766, -98.955668, 0.3719], [21.58491, -100.044278, 0.3719], [21.231054, -101.132888, 0.3719], [20.877198, -102.221498, 0.3719], [18.651516, -91.799355, 0.8168], [21.5644008, -96.6535174, 0.3675], [20.8361796, -95.4399768, 0.3675], [20.1079584, -94.22643620000001, 0.3675], [19.3797372, -93.01289560000001, 0.3675], [32.896801, -97.038002, 0.7951], [19.139589, -96.188602, 0.7778], [20.618779, -100.186449, 0.7054], [25.7698993683, -97.5252990723, 0.5926], [15.4526, -87.9236, 0.5744], [14.794549, -92.369871, 0.574], [19.3369, -99.56583, 0.5539], [26.0089, -98.2285, 0.5521], [25.562265, -103.404608, 0.4987], [20.6026992798, -97.4608001709, 0.4916], [22.262026, -100.935692, 0.4541], [26.5587, -78.6956, 0.4535], [27.5438, -99.4616, 0.4461], [22.9892, -82.4091, 0.4383], [20.930485, -89.645462, 0.4366], [23.7033, -98.956497, 0.4321], [21.699589, -102.318372, 0.4229], [29.092811, -111.053015, 0.22], [27.443899, -99.570503, 0.22], [25.53786, -100.928346, 0.22], [26.935, -105.397, 0.22]],
+                {
+  "minOpacity": 0.45,
+  "maxZoom": 5,
+  "radius": 26,
+  "blur": 18,
+}
+            );
+        
+    
+            heat_map_91dfedcafd65473348a677122cb5c429.addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+        
+    
+            var layer_control_e51f1a492c156472f0eb59cbb6416cab_layers = {
+                base_layers : {
+                    "Sat\u00e9lite Esri" : tile_layer_4c728b606011e9747fb435dc2915ca5f,
+                    "Mapa Calles Esri" : tile_layer_b6d16c56ccef2f2feb6a108298e76d5a,
+                    "Gris Claro Esri" : tile_layer_126c7268bdcb3e7273f62ac289bf9d82,
+                },
+                overlays :  {
+                    "Cobertura Radar 150 nm" : feature_group_abdfcb797d1a9a9c881b4785ba483fb0,
+                    "Aeronaves ADS-B detectadas" : feature_group_3f0e71f9e3de6e556339b40ebd41de51,
+                    "Mapa de Calor: Demanda 2018\u20132026" : heat_map_91dfedcafd65473348a677122cb5c429,
+                },
+            };
+            let layer_control_e51f1a492c156472f0eb59cbb6416cab = L.control.layers(
+                layer_control_e51f1a492c156472f0eb59cbb6416cab_layers.base_layers,
+                layer_control_e51f1a492c156472f0eb59cbb6416cab_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_d0f79f39d02d8c94e48059d5aa8a0ab7);
+
+        
+</script>
+</html>
